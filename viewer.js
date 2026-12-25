@@ -53,7 +53,11 @@
         const { chapter, control } = chapterControls[index];
         const bounds = chapter.getBoundingClientRect();
         if (bounds.top > boundary) continue;
-        if (bounds.bottom <= boundary || control.getBoundingClientRect().top <= boundary) controlToDock = control;
+        const nextChapter = chapterControls[index + 1]?.chapter;
+        const nextChapterVisible = nextChapter && nextChapter.getBoundingClientRect().top < innerHeight;
+        if (!nextChapterVisible && (bounds.bottom <= boundary || control.getBoundingClientRect().top <= boundary)) {
+          controlToDock = control;
+        }
         break;
       }
     }
