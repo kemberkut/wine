@@ -136,7 +136,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000008213.webp"
+      "detailImage": "assets/packaging-cutouts/ut000008213.webp",
+      "detailCutout": true
     },
     "УТ000007492": {
       "slide": 5,
@@ -181,7 +182,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007492.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007492.webp",
+      "detailCutout": true
     },
     "УТ000005235": {
       "slide": 5,
@@ -228,7 +230,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000005235.webp"
+      "detailImage": "assets/packaging-cutouts/ut000005235.webp",
+      "detailCutout": true
     },
     "УТ000029956": {
       "slide": 6,
@@ -273,7 +276,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000029956.webp"
+      "detailImage": "assets/packaging-cutouts/ut000029956.webp",
+      "detailCutout": true
     },
     "УТ000030105": {
       "slide": 6,
@@ -321,7 +325,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000030105.webp"
+      "detailImage": "assets/packaging-cutouts/ut000030105.webp",
+      "detailCutout": true
     },
     "УТ000030017": {
       "slide": 6,
@@ -366,7 +371,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000030017.webp"
+      "detailImage": "assets/packaging-cutouts/ut000030017.webp",
+      "detailCutout": true
     },
     "УТ000030094": {
       "slide": 6,
@@ -414,7 +420,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000030094.webp"
+      "detailImage": "assets/packaging-cutouts/ut000030094.webp",
+      "detailCutout": true
     },
     "УТ000007450": {
       "slide": 7,
@@ -462,7 +469,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007450.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007450.webp",
+      "detailCutout": true
     },
     "ЛД-00000357": {
       "slide": 7,
@@ -509,7 +517,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000357.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000357.webp",
+      "detailCutout": true
     },
     "ЛД-00000761": {
       "slide": 7,
@@ -553,7 +562,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000761.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000761.webp",
+      "detailCutout": true
     },
     "УТ000030237": {
       "slide": 9,
@@ -2107,7 +2117,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000003736.webp"
+      "detailImage": "assets/packaging-cutouts/ut000003736.webp",
+      "detailCutout": true
     },
     "УТ000002028": {
       "slide": 22,
@@ -2152,7 +2163,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002028.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002028.webp",
+      "detailCutout": true
     },
     "ЛД-00000710": {
       "slide": 22,
@@ -2197,7 +2209,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000710.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000710.webp",
+      "detailCutout": true
     },
     "УТ000006015": {
       "slide": 24,
@@ -2515,7 +2528,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000004925.webp"
+      "detailImage": "assets/packaging-cutouts/ut000004925.webp",
+      "detailCutout": true
     },
     "00-00000064": {
       "slide": 27,
@@ -2557,7 +2571,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/00-00000064.webp"
+      "detailImage": "assets/packaging-cutouts/00-00000064.webp",
+      "detailCutout": true
     },
     "ЛД-00001123": {
       "slide": 27,
@@ -2599,7 +2614,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00001123.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00001123.webp",
+      "detailCutout": true
     },
     "ЛД-00001124": {
       "slide": 27,
@@ -2641,7 +2657,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00001124.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00001124.webp",
+      "detailCutout": true
     },
     "УТ000028778": {
       "slide": 27,
@@ -2683,7 +2700,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000028778.webp"
+      "detailImage": "assets/packaging-cutouts/ut000028778.webp",
+      "detailCutout": true
     },
     "УТ000028776": {
       "slide": 28,
@@ -2726,7 +2744,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000028776.webp"
+      "detailImage": "assets/packaging-cutouts/ut000028776.webp",
+      "detailCutout": true
     },
     "УТ000005757": {
       "slide": 28,
@@ -2766,7 +2785,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000005757.webp"
+      "detailImage": "assets/packaging-cutouts/ut000005757.webp",
+      "detailCutout": true
     },
     "УТ000006319": {
       "slide": 28,
@@ -2809,7 +2829,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000006319.webp"
+      "detailImage": "assets/packaging-cutouts/ut000006319.webp",
+      "detailCutout": true
     },
     "УТ000006321": {
       "slide": 28,
@@ -2852,7 +2873,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000006321.webp"
+      "detailImage": "assets/packaging-cutouts/ut000006321.webp",
+      "detailCutout": true
     },
     "УТ000006320": {
       "slide": 29,
@@ -2898,7 +2920,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000006320.webp"
+      "detailImage": "assets/packaging-cutouts/ut000006320.webp",
+      "detailCutout": true
     },
     "УТ000007339": {
       "slide": 29,
@@ -2940,7 +2963,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007339.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007339.webp",
+      "detailCutout": true
     },
     "ЛД-00000414": {
       "slide": 30,
@@ -2982,7 +3006,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000414.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000414.webp",
+      "detailCutout": true
     },
     "ЛД-00000790": {
       "slide": 30,
@@ -3024,7 +3049,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000790.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000790.webp",
+      "detailCutout": true
     },
     "УТ000007702": {
       "slide": 30,
@@ -3066,7 +3092,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007702.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007702.webp",
+      "detailCutout": true
     },
     "УТ000008558": {
       "slide": 30,
@@ -3108,7 +3135,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000008558.webp"
+      "detailImage": "assets/packaging-cutouts/ut000008558.webp",
+      "detailCutout": true
     },
     "УТ000001567": {
       "slide": 31,
@@ -3151,7 +3179,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000001567.webp"
+      "detailImage": "assets/packaging-cutouts/ut000001567.webp",
+      "detailCutout": true
     },
     "УТ000001565": {
       "slide": 31,
@@ -3194,7 +3223,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000001565.webp"
+      "detailImage": "assets/packaging-cutouts/ut000001565.webp",
+      "detailCutout": true
     },
     "УТ000030344": {
       "slide": 31,
@@ -3240,7 +3270,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000030344.webp"
+      "detailImage": "assets/packaging-cutouts/ut000030344.webp",
+      "detailCutout": true
     },
     "УТ000001569": {
       "slide": 31,
@@ -3286,7 +3317,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000001569.webp"
+      "detailImage": "assets/packaging-cutouts/ut000001569.webp",
+      "detailCutout": true
     },
     "УТ000001566": {
       "slide": 32,
@@ -3331,7 +3363,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000001566.webp"
+      "detailImage": "assets/packaging-cutouts/ut000001566.webp",
+      "detailCutout": true
     },
     "УТ000007204": {
       "slide": 33,
@@ -3373,7 +3406,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Арманьяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007204.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007204.webp",
+      "detailCutout": true
     },
     "УТ000007198": {
       "slide": 33,
@@ -3418,7 +3452,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Арманьяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007198.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007198.webp",
+      "detailCutout": true
     },
     "УТ000007063": {
       "slide": 34,
@@ -3461,7 +3496,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007063.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007063.webp",
+      "detailCutout": true
     },
     "УТ000002373": {
       "slide": 34,
@@ -3503,7 +3539,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002373.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002373.webp",
+      "detailCutout": true
     },
     "УТ000028107": {
       "slide": 34,
@@ -3545,7 +3582,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000028107.webp"
+      "detailImage": "assets/packaging-cutouts/ut000028107.webp",
+      "detailCutout": true
     },
     "УТ000030703": {
       "slide": 35,
@@ -3660,7 +3698,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Джин",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000007040.webp"
+      "detailImage": "assets/packaging-cutouts/ut000007040.webp",
+      "detailCutout": true
     },
     "УТ000005205": {
       "slide": 36,
@@ -3701,7 +3740,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000005205.webp"
+      "detailImage": "assets/packaging-cutouts/ut000005205.webp",
+      "detailCutout": true
     },
     "УТ000029552": {
       "slide": 36,
@@ -3743,7 +3783,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000029552.webp"
+      "detailImage": "assets/packaging-cutouts/ut000029552.webp",
+      "detailCutout": true
     },
     "УТ000002376": {
       "slide": 36,
@@ -3784,7 +3825,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002376.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002376.webp",
+      "detailCutout": true
     },
     "УТ000002185": {
       "slide": 36,
@@ -3827,7 +3869,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002185.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002185.webp",
+      "detailCutout": true
     },
     "УТ000005261": {
       "slide": 37,
@@ -3870,7 +3913,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000005261.webp"
+      "detailImage": "assets/packaging-cutouts/ut000005261.webp",
+      "detailCutout": true
     },
     "ЛД-00000884": {
       "slide": 37,
@@ -3988,7 +4032,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ld-00000405.webp"
+      "detailImage": "assets/packaging-cutouts/ld-00000405.webp",
+      "detailCutout": true
     },
     "УТ000006150": {
       "slide": 38,
@@ -4034,7 +4079,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000006150.webp"
+      "detailImage": "assets/packaging-cutouts/ut000006150.webp",
+      "detailCutout": true
     },
     "УТ000029584": {
       "slide": 38,
@@ -4077,7 +4123,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000029584.webp"
+      "detailImage": "assets/packaging-cutouts/ut000029584.webp",
+      "detailCutout": true
     },
     "УТ000029840": {
       "slide": 38,
@@ -4123,8 +4170,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000029840.webp",
-      "packagingImage": "assets/packaging/ut000029840-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000029840.webp",
+      "detailCutout": true
     },
     "УТ000006529": {
       "slide": 39,
@@ -4167,7 +4214,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Граппа",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000006529.webp"
+      "detailImage": "assets/packaging-cutouts/ut000006529.webp",
+      "detailCutout": true
     },
     "УТ000002143": {
       "slide": 39,
@@ -4209,7 +4257,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Граппа",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002143.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002143.webp",
+      "detailCutout": true
     },
     "УТ000005222": {
       "slide": 41,
@@ -4252,8 +4301,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000005222.webp",
-      "packagingImage": "assets/packaging/ut000005222-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000005222.webp",
+      "detailCutout": true
     },
     "УТ000002550": {
       "slide": 41,
@@ -4294,8 +4343,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002550.webp",
-      "packagingImage": "assets/packaging/ut000002550-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002550.webp",
+      "detailCutout": true
     },
     "УТ000002551": {
       "slide": 41,
@@ -4336,8 +4385,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002551.webp",
-      "packagingImage": "assets/packaging/ut000002551-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002551.webp",
+      "detailCutout": true
     },
     "УТ000002513": {
       "slide": 41,
@@ -4377,8 +4426,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002513.webp",
-      "packagingImage": "assets/packaging/ut000002513-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002513.webp",
+      "detailCutout": true
     },
     "УТ000002851": {
       "slide": 42,
@@ -4419,8 +4468,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002851.webp",
-      "packagingImage": "assets/packaging/ut000002851-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002851.webp",
+      "detailCutout": true
     },
     "УТ000002480": {
       "slide": 42,
@@ -4464,8 +4513,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002480.webp",
-      "packagingImage": "assets/packaging/ut000002480-box.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002480.webp",
+      "detailCutout": true
     },
     "УТ000002538": {
       "slide": 42,
@@ -4506,7 +4555,8 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging/ut000002538.webp"
+      "detailImage": "assets/packaging-cutouts/ut000002538.webp",
+      "detailCutout": true
     }
   }
 };

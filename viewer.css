@@ -642,6 +642,7 @@ a:focus-visible, #close-product:focus-visible {
 .detail-photo-images { display: flex; width: 100%; height: 100%; }
 .detail-photo-images img { width: 100%; height: 100%; min-width: 0; object-fit: contain; }
 .detail-photo.has-gift-packaging { background: #fff; }
+.detail-photo.has-cutout-photo { background: #f1f1f1; }
 .detail-photo-images.has-packaging-photo img { width: 50%; }
 .detail-photo-images img[hidden] { display: none; }
 .detail-copy { position: absolute; left: 720px; top: 76px; width: 620px; }

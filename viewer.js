@@ -252,6 +252,7 @@
     const packagingPhoto = byId('product-packaging-image');
     packagingPhoto.hidden = !product.packagingImage;
     photo.closest('.detail-photo').classList.toggle('has-gift-packaging', !!product.giftPackaging);
+    photo.closest('.detail-photo').classList.toggle('has-cutout-photo', !!product.detailCutout);
     photo.parentElement.classList.toggle('has-packaging-photo', !!product.packagingImage);
     if (product.packagingImage) {
       packagingPhoto.alt = `Подарочная упаковка — ${product.name}`;
