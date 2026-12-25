@@ -468,22 +468,23 @@ a:focus-visible, #close-product:focus-visible {
 .web-product-photo { position: relative; aspect-ratio: 338.47 / 450; overflow: hidden; }
 .route-marker { display: block; height: 0; }
 .web-product-photo .route-marker { position: absolute; inset: 0 auto auto 0; }
-.web-product-origin { margin-top: 13px; color: var(--muted); font-size: 12px; line-height: 1.3; }
+.web-product-origin { margin-top: 24px; color: var(--muted); font-size: 12px; line-height: 1.3; }
 .web-product-name {
-  margin: 5px 0 0;
+  margin: 14px 0 0;
   color: #000;
   font-size: clamp(17px, 1.55vw, 23px);
   font-weight: 500;
   line-height: 1.19;
   letter-spacing: -.026em;
-  overflow-wrap: anywhere;
+  white-space: pre-line;
+  overflow-wrap: normal;
 }
 .web-product:focus-visible .web-product-name { color: var(--brand); }
 @media (hover: hover) {
   .web-product-name:hover { color: var(--brand); }
 }
 .web-product-specs {
-  margin: 10px 0 0;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
   color: var(--muted);
@@ -491,14 +492,17 @@ a:focus-visible, #close-product:focus-visible {
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
-.web-product-sku { margin-top: 15px; color: var(--brand); font-size: 11px; line-height: 1.2; }
+.web-product-sku { margin-top: 36px; color: var(--brand); font-size: 11px; line-height: 1.2; }
 
 @media (max-width: 970px) {
   .web-product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .web-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .web-product-origin { margin-top: 10px; font-size: 11px; }
+  .web-product-origin { margin-top: 18px; font-size: 11px; }
+  .web-product-name { margin-top: 10px; }
+  .web-product-specs { margin-top: 16px; }
+  .web-product-sku { margin-top: 30px; }
   .web-product-specs { font-size: 12px; }
 }
 
@@ -735,3 +739,5 @@ a:focus-visible, #close-product:focus-visible {
   .mobile-chapter-copy { top: 49%; width: 46%; line-height: 1.45; }
   .mobile-chapter-countries { position: absolute; z-index: 3; left: 7%; top: 79%; width: 48%; padding: 0; font-size: 13px; }
 }
+
+.web-product-specs > .product-packaging, #product-specs > .product-packaging { color: var(--brand); }

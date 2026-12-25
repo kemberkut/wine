@@ -248,6 +248,7 @@
     byId('product-specs').replaceChildren(...(product.detailSpecs || product.specs).map(text => {
       const item = document.createElement('li');
       item.textContent = text;
+      if (text === 'Подарочная упаковка') item.classList.add('product-packaging');
       return item;
     }));
     const details = byId('product-details');
