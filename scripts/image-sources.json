@@ -1,0 +1,1156 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "source": "assets/figma/01-299-6360@2x.png",
+      "asset": "assets/web-optimized/image-6ac607ff8d037b5e8b8c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I286-1266-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ba3f59785409d1c70356.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I286-1267-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f2da95a5a92eb202c477.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I286-1268-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-02c86bc5f4d593f17d9f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I286-1269-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-9b60148cb7e61ac87baa.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7300-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-997799820d26591884d8.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7301-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-778a4b876a55ac7ca665.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7302-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b7295f94b30b8dbab7c5.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7303-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-bc0abbc07855c2a7ecf0.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7382-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-903ebab387d89989da0f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7383-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-a5c67b9c04e81831bae3.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-7384-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-4f6bb2a22c5f43e4f64b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-8467-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-57476c1effe28dcf1a0f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-8468-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b60bd54aa04908be28a1.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-8469-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b31a72879eed1d56157b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I299-8559-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ab51c9823fc8934ab6fb.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2495-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f03be622a8724ceb39a1.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2496-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-38dda33757b25125b8d3.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2497-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-c361dee14b98fdc26439.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2498-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b6306a39d08fc198ffa8.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2541-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-bd89c121ec43d1d547e4.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2542-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-987bd6ac8124eb2afef0.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2543-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-aea298462c248e1fb928.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2587-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-c9d1746e35dd2d9dd68f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2588-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-d46c5df26875d409609f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2589-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-d5eb3c1d6fd45b5fa1fa.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2590-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-82a79c656efc801aebe0.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2663-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-3c8bb4d0e2d9183e8602.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2664-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ee0502f389b0a3c67299.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2665-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-282c43179f5d506b819d.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2666-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-300842e883cfdb255233.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2709-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-7c70055b934f7318a60e.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2710-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-887a1d097fc9aa93b0e9.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2711-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-042133da542bbb810376.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2755-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b625e719822edaa30de5.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2756-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-20a31538f6df0edbd5fa.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-2757-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-dc24c85b482cda554084.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3021-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-95474093a0fcc607929a.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3022-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-d121652e331481c5df77.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3023-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-1b9a66c4d333d406fa7a.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3024-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-798b4d4a81d7f2889cd7.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3067-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8e1583f8820a389f0e29.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3068-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-82d4c1526f83a2590a3f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3069-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-38969efd778308ac485f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3070-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f36fbdcbf49fcc8f62b9.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3113-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-a27a4f5d79e77e946d9f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3114-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-2d1becc7362986ef3faa.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3159-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-2a3f8b922b8f8a68882c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3160-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-568c43133b09af6f10fd.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3161-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-7603b4ade14e4f7e669b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3162-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-3bf97eb6f0f9bf5952af.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3205-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-846896f565fe08b81d9e.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3206-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8aded5010ec85463b868.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3207-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8bbaef3615304aebec7d.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3208-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f0f7471babfe910a15da.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3251-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-42741c260046723ffcc2.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3252-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-9008d0f09badae07f955.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3338-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-2fce6a5f7aa61aeaa0aa.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3369-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-efb50668d39c9ed3e001.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3370-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ac4dd534345f59b84fa5.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3371-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-5d727e93fcd32df3386c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3372-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-791764a29acf52ddd036.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3416-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ca3efc3534d35ec8ba8a.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3417-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-856f2ceea278b24febc1.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3462-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8ef8f9e1c465073ccd7b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3463-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-1e58bbfdb69b5a9a3c6d.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3464-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-af33c18682ec539254ff.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3465-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-3a7ceae2740404fe283f.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3508-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-27378f7538e0b7e1a12c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3509-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-848431d66a088e0817b0.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3554-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-1e09d5cbf0552f8fbd13.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3555-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-cef5c2333e8339ccc02e.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3556-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-0d05b07ed38044ac75d9.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3601-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-0a1861f1c4d7c7e8d6db.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3602-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-68b84f7e536b414ea340.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3603-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b33d75e64d71db329e50.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3797-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-38258346cc805284eea0.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3798-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f7df9cd10386de186d74.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3799-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-79ba39ac6ac5ebd03a69.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3800-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8452bb5046c3bd395b75.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-3947-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-57ba04290b8f2bd9034b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4031-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b8ba9b9d5460e215649a.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4032-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-be475e9a82376daeb85d.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4085-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-71288320457df086e735.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4086-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-4a98507a347643312532.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4087-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-2a365a3cc5bc77679690.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4195-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8c28e47917863a745065.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4196-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-0ad86dd69c7214c382ab.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4197-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-124b42ecdcfa79e652c4.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4198-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-d7ad2906ed8e96cd8e35.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4295-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-177a8ecffa9d2ed7937c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4296-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-d23fc0f00d80196f2a7c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4297-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-3cdb2a10c370bafedb5e.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4341-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-33859eaa40c55f78c771.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4342-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-5f08e36e10101b9fc258.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4343-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-98092327868cd74c039b.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4344-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-26c31694349fa8810c0c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4415-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-853df2ae6e09b35560a8.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I328-4416-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-41bc29c88f9ec654dfea.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-1952-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-b7a5a1156dec4168143e.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-1953-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-f8400cf6ae1f42d95293.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-1954-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-ae56c8cc09b944e5da60.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-1955-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8b90858cc83eeed1c5e1.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-4258-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-edf57a20eca6aca0ed8c.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-4259-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-edef89cea5b95e79c914.webp"
+    },
+    {
+      "source": "assets/figma/1-фото-I383-4260-286-1198@2x.png",
+      "asset": "assets/web-optimized/image-8cfe676a4d7ff9a681c2.webp"
+    },
+    {
+      "source": "assets/figma/bg-299-7371@2x.png",
+      "asset": "assets/web-optimized/image-d6f4485dc078cf61f60f.webp"
+    },
+    {
+      "source": "assets/figma/bg-47d60878bc.png",
+      "asset": "assets/web-optimized/image-baa7ff4604cb533a924f.webp"
+    },
+    {
+      "source": "assets/figma/bg-8596953e10.png",
+      "asset": "assets/web-optimized/image-944cfb5499d68ca3a3c3.avif",
+      "fallback_asset": "assets/web-optimized/image-a11caa7538ee96f87e2d.webp"
+    },
+    {
+      "source": "assets/figma/bg-I286-1308-286-1153@2x.png",
+      "asset": "assets/web-optimized/image-3f75a4f8af3fe893146a.webp"
+    },
+    {
+      "source": "assets/figma/bg-I299-6782-286-1153@2x.png",
+      "asset": "assets/web-optimized/image-ba99a2573ecc2621d676.webp"
+    },
+    {
+      "source": "assets/figma/bg-I299-7101-286-1153@2x.png",
+      "asset": "assets/web-optimized/image-879afe273025fd8c1821.webp"
+    },
+    {
+      "source": "assets/figma/image-18-47ab726621.png",
+      "asset": "assets/web-optimized/image-8aa004f9614cbd36b59a.webp"
+    },
+    {
+      "source": "assets/figma/image-24-f4235b8b82.png",
+      "asset": "assets/web-optimized/image-abe29a3d1e1bde09c5ed.webp"
+    },
+    {
+      "source": "assets/figma/image-25-23667d2a60.png",
+      "asset": "assets/web-optimized/image-4e76888c69a0e6e19759.webp"
+    },
+    {
+      "source": "assets/figma/image-26-ac7dbe7e65.png",
+      "asset": "assets/web-optimized/image-55a436b79e9a7ad495b7.webp"
+    },
+    {
+      "source": "assets/figma/image-27-ff83b33a3c.png",
+      "asset": "assets/web-optimized/image-de07367c421dfbc81c55.webp"
+    },
+    {
+      "source": "assets/figma/image-29-fd30f9ae1c.png",
+      "asset": "assets/web-optimized/image-0b4733a4f1c32a1fc199.webp"
+    },
+    {
+      "source": "assets/figma/section-image-35053e8c16.png",
+      "asset": "assets/web-optimized/image-0ff6b97bf813dca4ce57.webp"
+    },
+    {
+      "source": "assets/figma/логотип-I328-4612-286-1416-286-1414@2x.png",
+      "asset": "assets/figma/логотип-I328-4612-286-1416-286-1414@2x.png"
+    },
+    {
+      "source": "assets/packaging-cutouts/00-00000064.webp",
+      "asset": "assets/web-optimized/image-21e439ec86356f289188.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000357.webp",
+      "asset": "assets/web-optimized/image-e92158437112566b1aa0.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000405.webp",
+      "asset": "assets/web-optimized/image-f1c845bb3c762ce9a704.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000414.webp",
+      "asset": "assets/web-optimized/image-8ed525606b6bf0751fdc.avif",
+      "fallback_asset": "assets/web-optimized/image-96ed84c0a20b4454c2a5.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000710.webp",
+      "asset": "assets/web-optimized/image-677234f4ce027d8f2a16.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000761.webp",
+      "asset": "assets/web-optimized/image-90c8f71583d15aa9e603.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00000790.webp",
+      "asset": "assets/web-optimized/image-6a9ce118c6f64f620a41.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00001123.webp",
+      "asset": "assets/web-optimized/image-4565f7f32a772501887f.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ld-00001124.webp",
+      "asset": "assets/web-optimized/image-0eaccbf0fc8df40e3f5c.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000001565.webp",
+      "asset": "assets/web-optimized/image-96b08376f27a97e17cfe.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000001566.webp",
+      "asset": "assets/web-optimized/image-3c2a3cd7f44df53bfd26.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000001567.webp",
+      "asset": "assets/web-optimized/image-ff800fa673b2309a37d7.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000001569.webp",
+      "asset": "assets/web-optimized/image-da61c0a2ae7adac83880.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002028.webp",
+      "asset": "assets/web-optimized/image-303b2a2876f106d23a10.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002143.webp",
+      "asset": "assets/web-optimized/image-b27187421ea75c24964e.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002185.webp",
+      "asset": "assets/web-optimized/image-1f3fe0aa22db29c7ea11.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002373.webp",
+      "asset": "assets/web-optimized/image-82b42a7a3c6016214c1a.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002376.webp",
+      "asset": "assets/web-optimized/image-10348642ea2b71cea5e8.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002480.webp",
+      "asset": "assets/web-optimized/image-a9220ec65434f8f6f217.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002513.webp",
+      "asset": "assets/web-optimized/image-0d6ac7a06f0196224a0b.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002538.webp",
+      "asset": "assets/web-optimized/image-76fc88ee313576bae8c3.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002550.webp",
+      "asset": "assets/web-optimized/image-589a8302fde9bd583a91.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002551.webp",
+      "asset": "assets/web-optimized/image-bbc684b787be5cc05da1.avif",
+      "fallback_asset": "assets/web-optimized/image-5963f605dfe4d6163be9.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000002851.webp",
+      "asset": "assets/web-optimized/image-7c97a31f2628d03c4fcb.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000003736.webp",
+      "asset": "assets/web-optimized/image-5ba91c1ff48e72d2bd9b.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000004925.webp",
+      "asset": "assets/web-optimized/image-38354e247e8a0fc9eaf4.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000005205.webp",
+      "asset": "assets/web-optimized/image-0e81d7962c7101e054a0.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000005222.webp",
+      "asset": "assets/web-optimized/image-13bd78be3f6ff038ad5c.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000005235.webp",
+      "asset": "assets/web-optimized/image-fb748918d072aa0492e1.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000005261.webp",
+      "asset": "assets/web-optimized/image-78e179883d899b382187.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000005757.webp",
+      "asset": "assets/web-optimized/image-f401931d7f67ad317043.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000006150.webp",
+      "asset": "assets/web-optimized/image-a059be65ba671c0e1f31.avif",
+      "fallback_asset": "assets/web-optimized/image-849a0cc8e7e87795b28f.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000006319.webp",
+      "asset": "assets/web-optimized/image-45fa3d9aed7191ae84fa.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000006320.webp",
+      "asset": "assets/web-optimized/image-fe6360131a7971f46d1d.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000006321.webp",
+      "asset": "assets/web-optimized/image-b75c0c529b7e2f61f415.avif",
+      "fallback_asset": "assets/web-optimized/image-8ee91df76a4cd0f67014.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000006529.webp",
+      "asset": "assets/web-optimized/image-0f739952f24e4ef82dd5.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007040.webp",
+      "asset": "assets/web-optimized/image-59f1a7872c605e57d38b.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007063.webp",
+      "asset": "assets/web-optimized/image-299b353f8ecd519877f9.avif",
+      "fallback_asset": "assets/web-optimized/image-aa6ef023d48764f8d283.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007198.webp",
+      "asset": "assets/web-optimized/image-dce166f220cbc3cf4547.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007204.webp",
+      "asset": "assets/web-optimized/image-8e1fb2c5cee868e1456e.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007339.webp",
+      "asset": "assets/web-optimized/image-04ee83741b39597f6e85.avif",
+      "fallback_asset": "assets/web-optimized/image-25b9c3be6e3c37c359ca.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007450.webp",
+      "asset": "assets/web-optimized/image-3830e87cc19e1a5a63ea.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007492.webp",
+      "asset": "assets/web-optimized/image-5b29c8e83b269af35dd2.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000007702.webp",
+      "asset": "assets/web-optimized/image-197cb1833ef980b61c63.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000008213.webp",
+      "asset": "assets/web-optimized/image-12f3728e20f49e208c58.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000008558.webp",
+      "asset": "assets/web-optimized/image-2757a32f82cc2061cad6.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000028107.webp",
+      "asset": "assets/web-optimized/image-7efc22fb14147787fa98.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000028776.webp",
+      "asset": "assets/web-optimized/image-4e29ae6b200d323014d8.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000028778.webp",
+      "asset": "assets/web-optimized/image-9a9030a340fd4d11e016.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000029552.webp",
+      "asset": "assets/web-optimized/image-ce439527e749c1a5b71a.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000029584.webp",
+      "asset": "assets/web-optimized/image-d54f7dcf704f567ed1e0.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000029840.webp",
+      "asset": "assets/web-optimized/image-ce2d4521abb813eaa1ee.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000029956.webp",
+      "asset": "assets/web-optimized/image-0036c83e174aec8ded34.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000030017.webp",
+      "asset": "assets/web-optimized/image-0fe7768cb1abe0c996d9.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000030094.webp",
+      "asset": "assets/web-optimized/image-b9e69a90fffb2b9be2e3.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000030105.webp",
+      "asset": "assets/web-optimized/image-0ec54f1001cfbf9b641c.webp"
+    },
+    {
+      "source": "assets/packaging-cutouts/ut000030344.webp",
+      "asset": "assets/web-optimized/image-7aa592a024d2a81c863f.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I286-1266-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I286-1266-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I286-1267-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I286-1267-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I286-1268-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I286-1268-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I286-1269-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I286-1269-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7300-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7300-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7301-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7301-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7302-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7302-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7303-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7303-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7382-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7382-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7383-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7383-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-7384-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-7384-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-8467-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-8467-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-8468-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-8468-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-8469-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-8469-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I299-8559-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I299-8559-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2495-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2495-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2496-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2496-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2497-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2497-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2498-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2498-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2541-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2541-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2542-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2542-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2543-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2543-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2587-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2587-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2588-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2588-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2589-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2589-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2590-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2590-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2663-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2663-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2664-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2664-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2665-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2665-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2666-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2666-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2709-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2709-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2710-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2710-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2711-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2711-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2755-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2755-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2756-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2756-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-2757-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-2757-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3021-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3021-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3022-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3022-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3023-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3023-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3024-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3024-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3067-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3067-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3068-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3068-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3069-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3069-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3070-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3070-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3113-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3113-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3114-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3114-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3159-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3159-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3160-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3160-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3161-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3161-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3162-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3162-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3205-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3205-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3206-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3206-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3207-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3207-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3208-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3208-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3251-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3251-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3252-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3252-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3338-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3338-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3369-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3369-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3370-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3370-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3371-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3371-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3372-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3372-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3416-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3416-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3417-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3417-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3462-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3462-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3463-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3463-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3464-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3464-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3465-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3465-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3508-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3508-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3509-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3509-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3554-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3554-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3555-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3555-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3556-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3556-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3601-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3601-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3602-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3602-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3603-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3603-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3797-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3797-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3798-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3798-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3799-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3799-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3800-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3800-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-3947-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-3947-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4031-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4031-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4032-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4032-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4085-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4085-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4086-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4086-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4087-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4087-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4195-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4195-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4196-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4196-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4197-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4197-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4198-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4198-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4295-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4295-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4296-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4296-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4297-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4297-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4341-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4341-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4342-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4342-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4343-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4343-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4344-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4344-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4415-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4415-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I328-4416-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I328-4416-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-1952-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-1952-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-1953-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-1953-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-1954-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-1954-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-1955-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-1955-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-4258-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-4258-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-4259-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-4259-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/1-фото-I383-4260-286-1198@2x.webp",
+      "asset": "assets/web/1-фото-I383-4260-286-1198@2x.webp"
+    },
+    {
+      "source": "assets/web/fonte-detail.webp",
+      "asset": "assets/web/fonte-detail.webp"
+    },
+    {
+      "source": "assets/web/mouton-rothschild.png",
+      "asset": "assets/web-optimized/image-bffe7aa6f0bf2a081efb.webp"
+    },
+    {
+      "source": "assets/web/order-qr.webp",
+      "asset": "assets/web/order-qr.webp"
+    },
+    {
+      "source": "assets/web/order.webp",
+      "asset": "assets/web-optimized/image-0348840acd70698681eb.webp"
+    }
+  ]
+}

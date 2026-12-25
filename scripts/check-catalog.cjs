@@ -13,7 +13,7 @@ for (const [sku, p] of Object.entries(products)) {
   assert.ok(p.originalName, sku + ': original name');
   assert.ok(p.details['Описание']?.length, sku + ': description');
   assert.ok(Object.values(p.details).flat().every(t => typeof t === 'string' && t.trim()), sku + ': complete paragraphs');
-  for (const key of ['figmaImage', 'image', 'detailImage', 'packagingImage']) if (p[key]) assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',p[key])), sku + ': image ' + key);
+  for (const key of ['figmaImage', 'image', 'detailImage', 'packagingImage', 'detailFallbackImage']) if (p[key]) assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',p[key])), sku + ': image ' + key);
   if (p.giftPackaging) {
     assert.ok(p.detailImage, sku + ': packaged product photo');
     for (const specs of [p.specs, p.detailSpecs]) {
@@ -27,7 +27,13 @@ for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
   if (/^(https?:|tel:|mailto:|data:)/.test(path)) continue;
   assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',path)), 'Missing resource: ' + path);
 }
+for (const match of html.matchAll(/data-fallback-image="([^"]+)"/g)) {
+  assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',match[1])), 'Missing fallback: ' + match[1]);
+}
 assert.deepEqual(Object.entries(products).filter(([_,p])=>p.slide===13).map(([sku])=>sku).sort(), ['УТ000030244','УТ000005402','УТ000006407','УТ000002492'].sort());
-assert.ok(products['УТ000006015'].figmaImage.includes('mouton-rothschild'));
+const imageManifestPath = require('node:path').join(__dirname, 'image-sources.json');
+const imageSources = fs.existsSync(imageManifestPath) ? JSON.parse(fs.readFileSync(imageManifestPath, 'utf8')).images : [];
+const moutonImage = products['УТ000006015'].figmaImage;
+assert.ok((imageSources.find(row => row.asset === moutonImage)?.source || moutonImage).includes('mouton-rothschild'));
 assert.equal(Object.keys(products['УТ000028939'].details).filter(x=>['О бренде','Это интересно'].includes(x)).length, 2);
 console.log('PASS: 106 products, complete descriptions and original names; unique routes, local assets, Italian groups, Mouton photo and Epu sections.');

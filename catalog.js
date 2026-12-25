@@ -80,7 +80,7 @@ window.LADOGA_CATALOG = {
         82.763
       ],
       "detailImage": "assets/web/fonte-detail.webp",
-      "figmaImage": "assets/figma/1-фото-I286-1266-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ba3f59785409d1c70356.webp",
       "sourceCard": 1,
       "originalName": "Prosecco Fonte",
       "serving": "Подача: 6–8 °C",
@@ -124,7 +124,7 @@ window.LADOGA_CATALOG = {
         48.951,
         83.816
       ],
-      "figmaImage": "assets/figma/1-фото-I286-1267-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f2da95a5a92eb202c477.webp",
       "sourceCard": 2,
       "originalName": "Prosecco Bolla Extra Dry DOC",
       "serving": "Подача: 6–8 °C",
@@ -136,7 +136,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000008213.webp",
+      "detailImage": "assets/web-optimized/image-12f3728e20f49e208c58.webp",
       "detailCutout": true
     },
     "УТ000007492": {
@@ -170,7 +170,7 @@ window.LADOGA_CATALOG = {
         47.028,
         83.158
       ],
-      "figmaImage": "assets/figma/1-фото-I286-1268-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-02c86bc5f4d593f17d9f.webp",
       "sourceCard": 3,
       "originalName": "Prosecco Bolla Conegliano Valdobbiadene Superiore DOCG",
       "serving": "Подача: 8 °C",
@@ -182,7 +182,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007492.webp",
+      "detailImage": "assets/web-optimized/image-5b29c8e83b269af35dd2.webp",
       "detailCutout": true
     },
     "УТ000005235": {
@@ -218,7 +218,7 @@ window.LADOGA_CATALOG = {
         45.804,
         84.211
       ],
-      "figmaImage": "assets/figma/1-фото-I286-1269-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-9b60148cb7e61ac87baa.webp",
       "sourceCard": 4,
       "originalName": "Cava Nuviana Brut",
       "serving": "Подача: 5–7 °C",
@@ -230,7 +230,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000005235.webp",
+      "detailImage": "assets/web-optimized/image-fb748918d072aa0492e1.webp",
       "detailCutout": true
     },
     "УТ000029956": {
@@ -264,7 +264,7 @@ window.LADOGA_CATALOG = {
         46.853,
         82.237
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2495-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f03be622a8724ceb39a1.webp",
       "sourceCard": 5,
       "originalName": "Famille Antech Eugénie Crémant de Limoux",
       "serving": "",
@@ -276,7 +276,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000029956.webp",
+      "detailImage": "assets/web-optimized/image-0036c83e174aec8ded34.webp",
       "detailCutout": true
     },
     "УТ000030105": {
@@ -313,7 +313,7 @@ window.LADOGA_CATALOG = {
         45.455,
         86.842
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2496-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-38dda33757b25125b8d3.webp",
       "sourceCard": 6,
       "originalName": "Cremant dAlsace AOC Bestheim Brut White in gift box",
       "serving": "Подача: 8–10 °C",
@@ -325,7 +325,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000030105.webp",
+      "detailImage": "assets/web-optimized/image-0ec54f1001cfbf9b641c.webp",
       "detailCutout": true
     },
     "УТ000030017": {
@@ -359,7 +359,7 @@ window.LADOGA_CATALOG = {
         44.93,
         84.737
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2497-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-c361dee14b98fdc26439.webp",
       "sourceCard": 7,
       "originalName": "Champagne Bernard Remy Carte Blanche brut in gift box",
       "serving": "Подача: 8–10 °C",
@@ -371,7 +371,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000030017.webp",
+      "detailImage": "assets/web-optimized/image-0fe7768cb1abe0c996d9.webp",
       "detailCutout": true
     },
     "УТ000030094": {
@@ -408,7 +408,7 @@ window.LADOGA_CATALOG = {
         45.629,
         84.474
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2498-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b6306a39d08fc198ffa8.webp",
       "sourceCard": 8,
       "originalName": "Champagne Bernard Remy Rose brut in gift box",
       "serving": "Подача: 8–10 °C",
@@ -420,7 +420,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000030094.webp",
+      "detailImage": "assets/web-optimized/image-b9e69a90fffb2b9be2e3.webp",
       "detailCutout": true
     },
     "УТ000007450": {
@@ -457,7 +457,7 @@ window.LADOGA_CATALOG = {
         45.629,
         84.474
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2541-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-bd89c121ec43d1d547e4.webp",
       "sourceCard": 9,
       "originalName": "Champagne Arlaux Brut Grande Cuvée Premier Cru",
       "serving": "Подача: 8–10 °C",
@@ -469,7 +469,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007450.webp",
+      "detailImage": "assets/web-optimized/image-3830e87cc19e1a5a63ea.webp",
       "detailCutout": true
     },
     "ЛД-00000357": {
@@ -505,7 +505,7 @@ window.LADOGA_CATALOG = {
         49.301,
         85.658
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2542-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-987bd6ac8124eb2afef0.webp",
       "sourceCard": 10,
       "originalName": "Esse Millesime 2013",
       "serving": "Подача: 8–10 °C",
@@ -517,7 +517,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000357.webp",
+      "detailImage": "assets/web-optimized/image-e92158437112566b1aa0.webp",
       "detailCutout": true
     },
     "ЛД-00000761": {
@@ -550,7 +550,7 @@ window.LADOGA_CATALOG = {
         48.077,
         83.947
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2543-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-aea298462c248e1fb928.webp",
       "sourceCard": 11,
       "originalName": "Esse Grand Cuvee",
       "serving": "Подача: 8–10 °C",
@@ -562,7 +562,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Игристые вина и шампанское",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000761.webp",
+      "detailImage": "assets/web-optimized/image-90c8f71583d15aa9e603.webp",
       "detailCutout": true
     },
     "УТ000030237": {
@@ -595,7 +595,7 @@ window.LADOGA_CATALOG = {
         38.811,
         83.026
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2587-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-c9d1746e35dd2d9dd68f.webp",
       "sourceCard": 12,
       "originalName": "Margaux AOC. Alter Ego de Palmer 2021",
       "serving": "Подача: 16–18 °C",
@@ -635,7 +635,7 @@ window.LADOGA_CATALOG = {
         45.804,
         83.816
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2588-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-d46c5df26875d409609f.webp",
       "sourceCard": 13,
       "originalName": "Pomerol AOC. Chateau Clinet",
       "serving": "Подача: 14–16 °C",
@@ -676,7 +676,7 @@ window.LADOGA_CATALOG = {
         40.909,
         81.053
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2589-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-d5eb3c1d6fd45b5fa1fa.webp",
       "sourceCard": 14,
       "originalName": "Saint-Julien AOC. Chateau Talbot. Grand Cru Classe",
       "serving": "Подача: 16–18 °C",
@@ -717,7 +717,7 @@ window.LADOGA_CATALOG = {
         44.755,
         82.5
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2590-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-82a79c656efc801aebe0.webp",
       "sourceCard": 15,
       "originalName": "Saint-Estephe AOC. Les Pagodes de Cos",
       "serving": "Подача: 16–18 °C",
@@ -758,7 +758,7 @@ window.LADOGA_CATALOG = {
         41.434,
         84.605
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2663-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-3c8bb4d0e2d9183e8602.webp",
       "sourceCard": 16,
       "originalName": "Margaux AOC. La Sirene de Giscours",
       "serving": "Подача: 16 °C",
@@ -798,7 +798,7 @@ window.LADOGA_CATALOG = {
         42.133,
         83.684
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2664-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ee0502f389b0a3c67299.webp",
       "sourceCard": 17,
       "originalName": "Haut-Medoc AOC. Chateau Citran 2022",
       "serving": "Подача: 16–18 °C",
@@ -839,7 +839,7 @@ window.LADOGA_CATALOG = {
         45.105,
         84.868
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2665-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-282c43179f5d506b819d.webp",
       "sourceCard": 19,
       "originalName": "Bourgogne Pinot Noir AOC. Trenel",
       "serving": "Подача: 12 °C",
@@ -880,7 +880,7 @@ window.LADOGA_CATALOG = {
         48.776,
         86.447
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2666-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-300842e883cfdb255233.webp",
       "sourceCard": 22,
       "originalName": "Gevrey-Chambertin 1er Cru AOC \"Lavaut Saint-Jacques\" Frederic Magnien",
       "serving": "Подача: 15 °C",
@@ -921,7 +921,7 @@ window.LADOGA_CATALOG = {
         48.252,
         84.474
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2709-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-7c70055b934f7318a60e.webp",
       "sourceCard": 18,
       "originalName": "Pouilly-Fume AOC Domaine Tabordet",
       "serving": "Подача: 10–12 °C",
@@ -962,7 +962,7 @@ window.LADOGA_CATALOG = {
         46.853,
         85.395
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2710-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-887a1d097fc9aa93b0e9.webp",
       "sourceCard": 20,
       "originalName": "Sancerre Blanc AOC Domaine Franck Millet",
       "serving": "Подача: 10–12 °C",
@@ -1003,7 +1003,7 @@ window.LADOGA_CATALOG = {
         46.853,
         85.263
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2711-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-042133da542bbb810376.webp",
       "sourceCard": 21,
       "originalName": "Chablis AOC Roland Lavantureux",
       "serving": "Подача: 8–12 °C",
@@ -1044,7 +1044,7 @@ window.LADOGA_CATALOG = {
         39.336,
         84.868
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2755-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b625e719822edaa30de5.webp",
       "sourceCard": 23,
       "originalName": "Ribera del Duero DO. Legaris Crianza",
       "serving": "Подача: 16–18 °C",
@@ -1085,7 +1085,7 @@ window.LADOGA_CATALOG = {
         44.056,
         88.026
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2756-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-20a31538f6df0edbd5fa.webp",
       "sourceCard": 24,
       "originalName": "Viña Pomal Rioja Reserva",
       "serving": "Подача: 16–18 °C",
@@ -1125,7 +1125,7 @@ window.LADOGA_CATALOG = {
         42.308,
         83.947
       ],
-      "figmaImage": "assets/figma/1-фото-I328-2757-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-dc24c85b482cda554084.webp",
       "sourceCard": 25,
       "originalName": "Marques de Abadia Crianza",
       "serving": "Подача: 18–20 °C",
@@ -1166,7 +1166,7 @@ window.LADOGA_CATALOG = {
         41.958,
         85
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3159-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-2a3f8b922b8f8a68882c.webp",
       "sourceCard": 26,
       "originalName": "Bolla Amarone Della Valpolicella Classico DOCG",
       "serving": "Подача: 16–18 °C",
@@ -1207,7 +1207,7 @@ window.LADOGA_CATALOG = {
         44.231,
         86.053
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3160-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-568c43133b09af6f10fd.webp",
       "sourceCard": 28,
       "originalName": "Soave Classico Pra. \"Staforte\"",
       "serving": "Подача: 10–12 °C",
@@ -1247,7 +1247,7 @@ window.LADOGA_CATALOG = {
         44.93,
         85
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3161-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-7603b4ade14e4f7e669b.webp",
       "sourceCard": 32,
       "originalName": "Gavi del Comune di Gavi. La Chiara DOCG",
       "serving": "Подача: 10–12 °C",
@@ -1291,7 +1291,7 @@ window.LADOGA_CATALOG = {
         43.531,
         84.474
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3162-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-3bf97eb6f0f9bf5952af.webp",
       "sourceCard": 33,
       "originalName": "Bolgheri Vermentino Cipriana Paguro",
       "serving": "Подача: 10–12 °C",
@@ -1331,7 +1331,7 @@ window.LADOGA_CATALOG = {
         41.434,
         82.237
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3205-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-846896f565fe08b81d9e.webp",
       "sourceCard": 34,
       "originalName": "Bolgheri Rosso Cipriana",
       "serving": "Подача: 16–18 °C",
@@ -1372,7 +1372,7 @@ window.LADOGA_CATALOG = {
         43.706,
         86.579
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3206-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8aded5010ec85463b868.webp",
       "sourceCard": 27,
       "originalName": "La Pevera Toscana IGT Geografico",
       "serving": "Подача: 18–20 °C",
@@ -1413,7 +1413,7 @@ window.LADOGA_CATALOG = {
         39.685,
         83.684
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3207-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8bbaef3615304aebec7d.webp",
       "sourceCard": 31,
       "originalName": "Chianti Classico DOCG Geografico",
       "serving": "Подача: 14–16 °C",
@@ -1454,7 +1454,7 @@ window.LADOGA_CATALOG = {
         42.133,
         85.132
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3208-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f0f7471babfe910a15da.webp",
       "sourceCard": 35,
       "originalName": "Brunello di Montalcino La Lecciaia",
       "serving": "Подача: 18–20 °C",
@@ -1494,7 +1494,7 @@ window.LADOGA_CATALOG = {
         43.182,
         83.684
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3251-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-42741c260046723ffcc2.webp",
       "sourceCard": 29,
       "originalName": "Pavo Nero Rosso Geografico IGT",
       "serving": "Подача: 16–18 °C",
@@ -1537,7 +1537,7 @@ window.LADOGA_CATALOG = {
         46.329,
         86.974
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3252-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-9008d0f09badae07f955.webp",
       "sourceCard": 30,
       "originalName": "Pavo Nero Bianco Geografico IGT",
       "serving": "Подача: 10–12 °C",
@@ -1578,7 +1578,7 @@ window.LADOGA_CATALOG = {
         42.657,
         83.289
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3338-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-2fce6a5f7aa61aeaa0aa.webp",
       "sourceCard": 38,
       "originalName": "The Dry Land Collection Resolve Pinotage",
       "serving": "Подача: 16–18 °C",
@@ -1621,7 +1621,7 @@ window.LADOGA_CATALOG = {
         43.357,
         83.684
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3369-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-efb50668d39c9ed3e001.webp",
       "sourceCard": 36,
       "originalName": "Almaviva Epu, red dry 2021",
       "serving": "Подача: 14–16 °C",
@@ -1661,7 +1661,7 @@ window.LADOGA_CATALOG = {
         39.685,
         80.789
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3370-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ac4dd534345f59b84fa5.webp",
       "sourceCard": 37,
       "originalName": "Sena red dry 2016",
       "serving": "Подача: 16–18 °C",
@@ -1702,7 +1702,7 @@ window.LADOGA_CATALOG = {
         50.35,
         86.974
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3371-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-5d727e93fcd32df3386c.webp",
       "sourceCard": 39,
       "originalName": "Aresti Trisquel Gran Reserva Syrah",
       "serving": "Подача: 18 °C",
@@ -1743,7 +1743,7 @@ window.LADOGA_CATALOG = {
         49.301,
         86.316
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3372-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-791764a29acf52ddd036.webp",
       "sourceCard": 40,
       "originalName": "Aresti Trisquel Gran Reserva Sauvignon Blanc",
       "serving": "",
@@ -1783,7 +1783,7 @@ window.LADOGA_CATALOG = {
         39.685,
         82.895
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3416-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ca3efc3534d35ec8ba8a.webp",
       "sourceCard": 41,
       "originalName": "Huber Riesling Engelsberg",
       "serving": "Подача: 8–10 °C",
@@ -1823,7 +1823,7 @@ window.LADOGA_CATALOG = {
         41.608,
         84.737
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3417-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-856f2ceea278b24febc1.webp",
       "sourceCard": 42,
       "originalName": "Becksteiner Winzer white Riesling Freihand Oba",
       "serving": "Подача: 8–10 °C",
@@ -1862,7 +1862,7 @@ window.LADOGA_CATALOG = {
         49.301,
         86.184
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3462-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8ef8f9e1c465073ccd7b.webp",
       "sourceCard": 43,
       "originalName": "Kacha Valley Merlot",
       "serving": "Подача: 14–16 °C",
@@ -1902,7 +1902,7 @@ window.LADOGA_CATALOG = {
         48.252,
         84.605
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3463-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-1e58bbfdb69b5a9a3c6d.webp",
       "sourceCard": 44,
       "originalName": "Kacha Valley Chenin Blanc",
       "serving": "Подача: 10–12 °C",
@@ -1943,7 +1943,7 @@ window.LADOGA_CATALOG = {
         42.657,
         82.763
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3464-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-af33c18682ec539254ff.webp",
       "sourceCard": 45,
       "originalName": "Château de Talu Cabernet Sauvignon Reserve",
       "serving": "Подача: 16–18 °C",
@@ -1984,7 +1984,7 @@ window.LADOGA_CATALOG = {
         46.154,
         85.526
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3465-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-3a7ceae2740404fe283f.webp",
       "sourceCard": 46,
       "originalName": "Château de Talu Sauvignon Blanc Reserve",
       "serving": "Подача: 10–12 °C",
@@ -2025,7 +2025,7 @@ window.LADOGA_CATALOG = {
         45.804,
         86.711
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3508-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-27378f7538e0b7e1a12c.webp",
       "sourceCard": 47,
       "originalName": "Visokiy Bereg Riesling",
       "serving": "Подача: 10–12 °C",
@@ -2066,7 +2066,7 @@ window.LADOGA_CATALOG = {
         41.259,
         84.605
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3509-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-848431d66a088e0817b0.webp",
       "sourceCard": 48,
       "originalName": "Visokiy Bereg Grafit Merlot",
       "serving": "Подача: 14–16 °C",
@@ -2106,7 +2106,7 @@ window.LADOGA_CATALOG = {
         49.65,
         86.842
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3554-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-1e09d5cbf0552f8fbd13.webp",
       "sourceCard": 49,
       "originalName": "Kopke Colheita Porto 1985 in wooden gift box",
       "serving": "Подача: 14–16 °C",
@@ -2117,7 +2117,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000003736.webp",
+      "detailImage": "assets/web-optimized/image-5ba91c1ff48e72d2bd9b.webp",
       "detailCutout": true
     },
     "УТ000002028": {
@@ -2152,7 +2152,7 @@ window.LADOGA_CATALOG = {
         50.175,
         82.895
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3555-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-cef5c2333e8339ccc02e.webp",
       "sourceCard": 50,
       "originalName": "Kopke 10 Y.O. Porto",
       "serving": "Подача: 14–16 °C",
@@ -2163,7 +2163,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002028.webp",
+      "detailImage": "assets/web-optimized/image-303b2a2876f106d23a10.webp",
       "detailCutout": true
     },
     "ЛД-00000710": {
@@ -2198,7 +2198,7 @@ window.LADOGA_CATALOG = {
         44.755,
         84.868
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3556-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-0d05b07ed38044ac75d9.webp",
       "sourceCard": 51,
       "originalName": "Gran Cruz Porto 20 Years",
       "serving": "Подача: 14–16 °C",
@@ -2209,7 +2209,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Креплёные вина / Портвейн",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000710.webp",
+      "detailImage": "assets/web-optimized/image-677234f4ce027d8f2a16.webp",
       "detailCutout": true
     },
     "УТ000006015": {
@@ -2236,10 +2236,10 @@ window.LADOGA_CATALOG = {
         ]
       },
       "cardName": "Шато Мутон\nРотшильд Пойяк",
-      "figmaImage": "assets/web/mouton-rothschild.png",
+      "figmaImage": "assets/web-optimized/image-bffe7aa6f0bf2a081efb.webp",
       "sourceCard": 52,
       "originalName": "Château Mouton Rothschild Pauillac 2011",
-      "detailImage": "assets/web/mouton-rothschild.png",
+      "detailImage": "assets/web-optimized/image-bffe7aa6f0bf2a081efb.webp",
       "serving": "Подача: 16 °C",
       "detailSpecs": [
         "Красное, сухое, 0,75 л, 13%, 2011",
@@ -2278,7 +2278,7 @@ window.LADOGA_CATALOG = {
         44.231,
         87.368
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3601-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-0a1861f1c4d7c7e8d6db.webp",
       "sourceCard": 53,
       "originalName": "Château Margaux Premier Grand Cru Classé Margaux AOC",
       "serving": "Подача: 16 °C",
@@ -2319,7 +2319,7 @@ window.LADOGA_CATALOG = {
         41.608,
         82.763
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3602-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-68b84f7e536b414ea340.webp",
       "sourceCard": 54,
       "originalName": "Chateau Cheval Blanc Grand Cru Classe, Saint-Emilion Grand Cru AOC 2012",
       "serving": "Подача: 14–16 °C",
@@ -2360,7 +2360,7 @@ window.LADOGA_CATALOG = {
         43.007,
         85.789
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3603-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b33d75e64d71db329e50.webp",
       "sourceCard": 55,
       "originalName": "Chateau Latour Premier Grand Cru Classe Pauillac",
       "serving": "Подача: 16 °C",
@@ -2399,7 +2399,7 @@ window.LADOGA_CATALOG = {
         54.371,
         87.237
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7300-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-997799820d26591884d8.webp",
       "sourceCard": 60,
       "originalName": "Krutoyar Buckwheat Whisky",
       "serving": "Подача: 18–20 °C",
@@ -2437,7 +2437,7 @@ window.LADOGA_CATALOG = {
         52.972,
         86.579
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7301-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-778a4b876a55ac7ca665.webp",
       "sourceCard": 61,
       "originalName": "Krutoyar Malt Whisky",
       "serving": "Подача: 18–20 °C",
@@ -2475,7 +2475,7 @@ window.LADOGA_CATALOG = {
         45.455,
         83.553
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7302-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b7295f94b30b8dbab7c5.webp",
       "sourceCard": 62,
       "originalName": "Cutty Sark 12 YO",
       "serving": "Подача: 18–20 °C",
@@ -2517,7 +2517,7 @@ window.LADOGA_CATALOG = {
         40.909,
         84.737
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7303-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-bc0abbc07855c2a7ecf0.webp",
       "sourceCard": 63,
       "originalName": "Cutty Sark Original",
       "serving": "Подача: 18–20 °C",
@@ -2528,7 +2528,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000004925.webp",
+      "detailImage": "assets/web-optimized/image-38354e247e8a0fc9eaf4.webp",
       "detailCutout": true
     },
     "00-00000064": {
@@ -2560,7 +2560,7 @@ window.LADOGA_CATALOG = {
         48.601,
         84.474
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3021-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-95474093a0fcc607929a.webp",
       "sourceCard": 64,
       "originalName": "Glen Moray Single Malt Elgin Heritage 12 YO in gift box",
       "serving": "Подача: 18 °C",
@@ -2571,7 +2571,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/00-00000064.webp",
+      "detailImage": "assets/web-optimized/image-21e439ec86356f289188.webp",
       "detailCutout": true
     },
     "ЛД-00001123": {
@@ -2603,7 +2603,7 @@ window.LADOGA_CATALOG = {
         48.951,
         85.526
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3022-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-d121652e331481c5df77.webp",
       "sourceCard": 65,
       "originalName": "Glen Moray Single Malt 15 YO in gift box",
       "serving": "Подача: 16–18 °C",
@@ -2614,7 +2614,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00001123.webp",
+      "detailImage": "assets/web-optimized/image-4565f7f32a772501887f.webp",
       "detailCutout": true
     },
     "ЛД-00001124": {
@@ -2646,7 +2646,7 @@ window.LADOGA_CATALOG = {
         51.748,
         87.632
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3023-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-1b9a66c4d333d406fa7a.webp",
       "sourceCard": 66,
       "originalName": "Glen Moray Single Malt 18 YO in gift box",
       "serving": "Подача: 18 °C",
@@ -2657,7 +2657,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00001124.webp",
+      "detailImage": "assets/web-optimized/image-0eaccbf0fc8df40e3f5c.webp",
       "detailCutout": true
     },
     "УТ000028778": {
@@ -2689,7 +2689,7 @@ window.LADOGA_CATALOG = {
         52.273,
         87.237
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3024-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-798b4d4a81d7f2889cd7.webp",
       "sourceCard": 67,
       "originalName": "Glen Moray Our Classic",
       "serving": "Подача: 16–18 °C",
@@ -2700,7 +2700,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000028778.webp",
+      "detailImage": "assets/web-optimized/image-9a9030a340fd4d11e016.webp",
       "detailCutout": true
     },
     "УТ000028776": {
@@ -2733,7 +2733,7 @@ window.LADOGA_CATALOG = {
         49.825,
         85.921
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3067-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8e1583f8820a389f0e29.webp",
       "sourceCard": 68,
       "originalName": "Glen Moray Double Cask Sherry Cask Finish",
       "serving": "Подача: 16–18 °C",
@@ -2744,7 +2744,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000028776.webp",
+      "detailImage": "assets/web-optimized/image-4e29ae6b200d323014d8.webp",
       "detailCutout": true
     },
     "УТ000005757": {
@@ -2775,7 +2775,7 @@ window.LADOGA_CATALOG = {
         56.119,
         81.974
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3068-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-82d4c1526f83a2590a3f.webp",
       "sourceCard": 69,
       "originalName": "Akashi Single Malt in gift box",
       "serving": "Подача: 16–18 °C",
@@ -2785,7 +2785,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000005757.webp",
+      "detailImage": "assets/web-optimized/image-f401931d7f67ad317043.webp",
       "detailCutout": true
     },
     "УТ000006319": {
@@ -2818,7 +2818,7 @@ window.LADOGA_CATALOG = {
         44.93,
         86.447
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3069-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-38969efd778308ac485f.webp",
       "sourceCard": 70,
       "originalName": "The Whistler Calvados Cask Finish Irish Whiskey",
       "serving": "Подача: 16–18 °C",
@@ -2829,7 +2829,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000006319.webp",
+      "detailImage": "assets/web-optimized/image-45fa3d9aed7191ae84fa.webp",
       "detailCutout": true
     },
     "УТ000006321": {
@@ -2862,7 +2862,7 @@ window.LADOGA_CATALOG = {
         50.874,
         87.895
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3070-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f36fbdcbf49fcc8f62b9.webp",
       "sourceCard": 71,
       "originalName": "The Whistler Mosaique Marsala Cask Irish Whiskey",
       "serving": "Подача: 16–18 °C",
@@ -2873,8 +2873,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000006321.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-b75c0c529b7e2f61f415.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-8ee91df76a4cd0f67014.webp"
     },
     "УТ000006320": {
       "slide": 29,
@@ -2909,7 +2910,7 @@ window.LADOGA_CATALOG = {
         48.077,
         87.632
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3113-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-a27a4f5d79e77e946d9f.webp",
       "sourceCard": 72,
       "originalName": "The Whistler Oloroso Sherry Cask Finish Irish Whiskey",
       "serving": "Подача: 16–18 °C",
@@ -2920,7 +2921,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000006320.webp",
+      "detailImage": "assets/web-optimized/image-fe6360131a7971f46d1d.webp",
       "detailCutout": true
     },
     "УТ000007339": {
@@ -2952,7 +2953,7 @@ window.LADOGA_CATALOG = {
         49.476,
         88.421
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3114-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-2d1becc7362986ef3faa.webp",
       "sourceCard": 73,
       "originalName": "The Whistler P.X. I Love You Single Malt Irish Whiskey in gift box",
       "serving": "Подача: 16–18 °C",
@@ -2963,8 +2964,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Виски",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007339.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-04ee83741b39597f6e85.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-25b9c3be6e3c37c359ca.webp"
     },
     "ЛД-00000414": {
       "slide": 30,
@@ -2995,7 +2997,7 @@ window.LADOGA_CATALOG = {
         41.783,
         85.658
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3797-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-38258346cc805284eea0.webp",
       "sourceCard": 81,
       "originalName": "Roullet V.S.O.P. in gift box",
       "serving": "Подача: 20 °C",
@@ -3006,8 +3008,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000414.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-8ed525606b6bf0751fdc.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-96ed84c0a20b4454c2a5.webp"
     },
     "ЛД-00000790": {
       "slide": 30,
@@ -3038,7 +3041,7 @@ window.LADOGA_CATALOG = {
         42.657,
         88.289
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3798-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f7df9cd10386de186d74.webp",
       "sourceCard": 82,
       "originalName": "Roullet VS Cognac",
       "serving": "Подача: 20 °C",
@@ -3049,7 +3052,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000790.webp",
+      "detailImage": "assets/web-optimized/image-6a9ce118c6f64f620a41.webp",
       "detailCutout": true
     },
     "УТ000007702": {
@@ -3081,7 +3084,7 @@ window.LADOGA_CATALOG = {
         65.559,
         73.289
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3799-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-79ba39ac6ac5ebd03a69.webp",
       "sourceCard": 83,
       "originalName": "Roullet X.O. Cadet in gift box",
       "serving": "Подача: 20 °C",
@@ -3092,7 +3095,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007702.webp",
+      "detailImage": "assets/web-optimized/image-197cb1833ef980b61c63.webp",
       "detailCutout": true
     },
     "УТ000008558": {
@@ -3124,7 +3127,7 @@ window.LADOGA_CATALOG = {
         62.937,
         66.974
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3800-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8452bb5046c3bd395b75.webp",
       "sourceCard": 84,
       "originalName": "Roullet 250 Anniversaire",
       "serving": "Подача: 20 °C",
@@ -3135,7 +3138,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000008558.webp",
+      "detailImage": "assets/web-optimized/image-2757a32f82cc2061cad6.webp",
       "detailCutout": true
     },
     "УТ000001567": {
@@ -3168,7 +3171,7 @@ window.LADOGA_CATALOG = {
         59.79,
         72.105
       ],
-      "figmaImage": "assets/figma/1-фото-I383-1952-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b7a5a1156dec4168143e.webp",
       "sourceCard": 85,
       "originalName": "Roullet X.O. Gold Champagne in cardboard box with magnetic clasp",
       "serving": "",
@@ -3179,7 +3182,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000001567.webp",
+      "detailImage": "assets/web-optimized/image-ff800fa673b2309a37d7.webp",
       "detailCutout": true
     },
     "УТ000001565": {
@@ -3212,7 +3215,7 @@ window.LADOGA_CATALOG = {
         73.951,
         79.605
       ],
-      "figmaImage": "assets/figma/1-фото-I383-1953-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-f8400cf6ae1f42d95293.webp",
       "sourceCard": 86,
       "originalName": "Roullet X.O. Royal Fins Bois in cardboard box with magnetic clasp",
       "serving": "Подача: 20 °C",
@@ -3223,7 +3226,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000001565.webp",
+      "detailImage": "assets/web-optimized/image-96b08376f27a97e17cfe.webp",
       "detailCutout": true
     },
     "УТ000030344": {
@@ -3259,7 +3262,7 @@ window.LADOGA_CATALOG = {
         67.308,
         78.421
       ],
-      "figmaImage": "assets/figma/1-фото-I383-1954-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ae56c8cc09b944e5da60.webp",
       "sourceCard": 87,
       "originalName": "Roullet XXO Cuvée Jubilé",
       "serving": "",
@@ -3270,7 +3273,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000030344.webp",
+      "detailImage": "assets/web-optimized/image-7aa592a024d2a81c863f.webp",
       "detailCutout": true
     },
     "УТ000001569": {
@@ -3306,7 +3309,7 @@ window.LADOGA_CATALOG = {
         67.483,
         79.079
       ],
-      "figmaImage": "assets/figma/1-фото-I383-1955-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8b90858cc83eeed1c5e1.webp",
       "sourceCard": 88,
       "originalName": "Roullet Heritage Grande Champagne",
       "serving": "Подача: 20 °C",
@@ -3317,7 +3320,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000001569.webp",
+      "detailImage": "assets/web-optimized/image-da61c0a2ae7adac83880.webp",
       "detailCutout": true
     },
     "УТ000001566": {
@@ -3352,7 +3355,7 @@ window.LADOGA_CATALOG = {
         71.154,
         81.184
       ],
-      "figmaImage": "assets/figma/1-фото-I328-3947-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-57ba04290b8f2bd9034b.webp",
       "sourceCard": 89,
       "originalName": "Roullet Heritage Fins Bois",
       "serving": "Подача: 18 °C",
@@ -3363,7 +3366,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Коньяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000001566.webp",
+      "detailImage": "assets/web-optimized/image-3c2a3cd7f44df53bfd26.webp",
       "detailCutout": true
     },
     "УТ000007204": {
@@ -3395,7 +3398,7 @@ window.LADOGA_CATALOG = {
         66.434,
         79.079
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4031-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b8ba9b9d5460e215649a.webp",
       "sourceCard": 76,
       "originalName": "Janneau X.O. in gift box",
       "serving": "Подача: 20–22 °C",
@@ -3406,7 +3409,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Арманьяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007204.webp",
+      "detailImage": "assets/web-optimized/image-8e1fb2c5cee868e1456e.webp",
       "detailCutout": true
     },
     "УТ000007198": {
@@ -3441,7 +3444,7 @@ window.LADOGA_CATALOG = {
         69.056,
         81.579
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4032-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-be475e9a82376daeb85d.webp",
       "sourceCard": 77,
       "originalName": "Janneau Napoleon",
       "serving": "Подача: 20–22 °C",
@@ -3452,7 +3455,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Арманьяк",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007198.webp",
+      "detailImage": "assets/web-optimized/image-dce166f220cbc3cf4547.webp",
       "detailCutout": true
     },
     "УТ000007063": {
@@ -3485,7 +3488,7 @@ window.LADOGA_CATALOG = {
         53.846,
         86.184
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4085-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-71288320457df086e735.webp",
       "sourceCard": 78,
       "originalName": "Pere Magloire V.S.O.P. Single Malt Cask Finish in gift box",
       "serving": "Подача: 20–22 °C",
@@ -3496,8 +3499,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007063.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-299b353f8ecd519877f9.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-aa6ef023d48764f8d283.webp"
     },
     "УТ000002373": {
       "slide": 34,
@@ -3528,7 +3532,7 @@ window.LADOGA_CATALOG = {
         75.35,
         78.947
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4086-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-4a98507a347643312532.webp",
       "sourceCard": 79,
       "originalName": "Pere Magloire Memoire X.O. in gift box",
       "serving": "Подача: 20–22 °C",
@@ -3539,7 +3543,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002373.webp",
+      "detailImage": "assets/web-optimized/image-82b42a7a3c6016214c1a.webp",
       "detailCutout": true
     },
     "УТ000028107": {
@@ -3571,7 +3575,7 @@ window.LADOGA_CATALOG = {
         46.853,
         86.579
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4087-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-2a365a3cc5bc77679690.webp",
       "sourceCard": 80,
       "originalName": "Pere Magloire FINE V.S. in gift box",
       "serving": "Подача: 20–22 °C",
@@ -3582,7 +3586,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Кальвадос",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000028107.webp",
+      "detailImage": "assets/web-optimized/image-7efc22fb14147787fa98.webp",
       "detailCutout": true
     },
     "УТ000030703": {
@@ -3612,7 +3616,7 @@ window.LADOGA_CATALOG = {
         74.126,
         78.421
       ],
-      "figmaImage": "assets/figma/1-фото-I383-4258-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-edf57a20eca6aca0ed8c.webp",
       "sourceCard": 97,
       "originalName": "Hokku Gin",
       "serving": "",
@@ -3648,7 +3652,7 @@ window.LADOGA_CATALOG = {
         73.252,
         80
       ],
-      "figmaImage": "assets/figma/1-фото-I383-4259-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-edef89cea5b95e79c914.webp",
       "sourceCard": 98,
       "originalName": "Hokku Fuyu (Winter)",
       "serving": "",
@@ -3688,7 +3692,7 @@ window.LADOGA_CATALOG = {
         59.615,
         83.158
       ],
-      "figmaImage": "assets/figma/1-фото-I383-4260-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8cfe676a4d7ff9a681c2.webp",
       "sourceCard": 99,
       "originalName": "Barrister Organic",
       "serving": "Подача: 4–6 °C",
@@ -3698,7 +3702,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Джин",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000007040.webp",
+      "detailImage": "assets/web-optimized/image-59f1a7872c605e57d38b.webp",
       "detailCutout": true
     },
     "УТ000005205": {
@@ -3730,7 +3734,7 @@ window.LADOGA_CATALOG = {
         41.783,
         83.816
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4195-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-8c28e47917863a745065.webp",
       "sourceCard": 90,
       "originalName": "Imperial Collection Gold Black Edition",
       "serving": "Подача: 5–12 °C",
@@ -3740,7 +3744,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000005205.webp",
+      "detailImage": "assets/web-optimized/image-0e81d7962c7101e054a0.webp",
       "detailCutout": true
     },
     "УТ000029552": {
@@ -3772,7 +3776,7 @@ window.LADOGA_CATALOG = {
         39.336,
         81.579
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4196-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-0ad86dd69c7214c382ab.webp",
       "sourceCard": 91,
       "originalName": "Romanov Vodka",
       "serving": "Подача: 5–12 °C",
@@ -3783,7 +3787,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000029552.webp",
+      "detailImage": "assets/web-optimized/image-ce439527e749c1a5b71a.webp",
       "detailCutout": true
     },
     "УТ000002376": {
@@ -3815,7 +3819,7 @@ window.LADOGA_CATALOG = {
         44.58,
         78.421
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4197-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-124b42ecdcfa79e652c4.webp",
       "sourceCard": 92,
       "originalName": "Czar's Gold",
       "serving": "Подача: 5–12 °C",
@@ -3825,7 +3829,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002376.webp",
+      "detailImage": "assets/web-optimized/image-10348642ea2b71cea5e8.webp",
       "detailCutout": true
     },
     "УТ000002185": {
@@ -3859,7 +3863,7 @@ window.LADOGA_CATALOG = {
         59.615,
         81.711
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4198-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-d7ad2906ed8e96cd8e35.webp",
       "sourceCard": 93,
       "originalName": "Tsarskoe Selo",
       "serving": "Подача: 5–12 °C",
@@ -3869,7 +3873,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002185.webp",
+      "detailImage": "assets/web-optimized/image-1f3fe0aa22db29c7ea11.webp",
       "detailCutout": true
     },
     "УТ000005261": {
@@ -3903,7 +3907,7 @@ window.LADOGA_CATALOG = {
         52.273,
         86.053
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4295-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-177a8ecffa9d2ed7937c.webp",
       "sourceCard": 94,
       "originalName": "Tsar Ivan the Terrible",
       "serving": "Подача: 5–12 °C",
@@ -3913,7 +3917,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Водка",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000005261.webp",
+      "detailImage": "assets/web-optimized/image-78e179883d899b382187.webp",
       "detailCutout": true
     },
     "ЛД-00000884": {
@@ -3943,7 +3947,7 @@ window.LADOGA_CATALOG = {
         41.259,
         82.368
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4296-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-d23fc0f00d80196f2a7c.webp",
       "sourceCard": 95,
       "originalName": "iCON Blue",
       "serving": "",
@@ -3982,7 +3986,7 @@ window.LADOGA_CATALOG = {
         41.434,
         81.842
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4297-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-3cdb2a10c370bafedb5e.webp",
       "sourceCard": 96,
       "originalName": "iCON Red",
       "serving": "",
@@ -4021,7 +4025,7 @@ window.LADOGA_CATALOG = {
         63.112,
         88.026
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4341-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-33859eaa40c55f78c771.webp",
       "sourceCard": 56,
       "originalName": "327 Double Aged Rum XO",
       "serving": "Подача: 18–20 °C",
@@ -4032,7 +4036,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ld-00000405.webp",
+      "detailImage": "assets/web-optimized/image-f1c845bb3c762ce9a704.webp",
       "detailCutout": true
     },
     "УТ000006150": {
@@ -4068,7 +4072,7 @@ window.LADOGA_CATALOG = {
         63.287,
         87.763
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4342-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-5f08e36e10101b9fc258.webp",
       "sourceCard": 57,
       "originalName": "Single Estate Rum Lazy Dodo",
       "serving": "Подача: 18–20 °C",
@@ -4079,8 +4083,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000006150.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-a059be65ba671c0e1f31.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-849a0cc8e7e87795b28f.webp"
     },
     "УТ000029584": {
       "slide": 38,
@@ -4112,7 +4117,7 @@ window.LADOGA_CATALOG = {
         52.448,
         85.789
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4343-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-98092327868cd74c039b.webp",
       "sourceCard": 58,
       "originalName": "Botran Reserva Clásica Nº8 Ron Gift Box",
       "serving": "Подача: 18–20 °C",
@@ -4123,7 +4128,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000029584.webp",
+      "detailImage": "assets/web-optimized/image-d54f7dcf704f567ed1e0.webp",
       "detailCutout": true
     },
     "УТ000029840": {
@@ -4159,7 +4164,7 @@ window.LADOGA_CATALOG = {
         56.643,
         83.553
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4344-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-26c31694349fa8810c0c.webp",
       "sourceCard": 59,
       "originalName": "Viejo de Caldas Gran Reserva Especial 15 in gift box",
       "serving": "Подача: 18–20 °C",
@@ -4170,7 +4175,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Ром",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000029840.webp",
+      "detailImage": "assets/web-optimized/image-ce2d4521abb813eaa1ee.webp",
       "detailCutout": true
     },
     "УТ000006529": {
@@ -4203,7 +4208,7 @@ window.LADOGA_CATALOG = {
         53.147,
         78.421
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4415-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-853df2ae6e09b35560a8.webp",
       "sourceCard": 74,
       "originalName": "Sibona Riserva Sauternes Wood Finish in tube",
       "serving": "Подача: 17–19 °C",
@@ -4214,7 +4219,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Граппа",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000006529.webp",
+      "detailImage": "assets/web-optimized/image-0f739952f24e4ef82dd5.webp",
       "detailCutout": true
     },
     "УТ000002143": {
@@ -4246,7 +4251,7 @@ window.LADOGA_CATALOG = {
         50.699,
         84.211
       ],
-      "figmaImage": "assets/figma/1-фото-I328-4416-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-41bc29c88f9ec654dfea.webp",
       "sourceCard": 75,
       "originalName": "Sibona X.O.",
       "serving": "Подача: 17–19 °C",
@@ -4257,7 +4262,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Крепкие спиртные напитки / Граппа",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002143.webp",
+      "detailImage": "assets/web-optimized/image-b27187421ea75c24964e.webp",
       "detailCutout": true
     },
     "УТ000005222": {
@@ -4291,7 +4296,7 @@ window.LADOGA_CATALOG = {
         58.741,
         69.605
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7382-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-903ebab387d89989da0f.webp",
       "sourceCard": 100,
       "originalName": "Imperial collection Red with flowers and dragons in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4301,7 +4306,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000005222.webp",
+      "detailImage": "assets/web-optimized/image-13bd78be3f6ff038ad5c.webp",
       "detailCutout": true
     },
     "УТ000002550": {
@@ -4333,7 +4338,7 @@ window.LADOGA_CATALOG = {
         62.413,
         74.079
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7383-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-a5c67b9c04e81831bae3.webp",
       "sourceCard": 101,
       "originalName": "Imperial collection Emerald (green) in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4343,7 +4348,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002550.webp",
+      "detailImage": "assets/web-optimized/image-589a8302fde9bd583a91.webp",
       "detailCutout": true
     },
     "УТ000002551": {
@@ -4375,7 +4380,7 @@ window.LADOGA_CATALOG = {
         62.413,
         70
       ],
-      "figmaImage": "assets/figma/1-фото-I299-7384-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-4f6bb2a22c5f43e4f64b.webp",
       "sourceCard": 102,
       "originalName": "Imperial collection Sapphire (blue) in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4385,8 +4390,9 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002551.webp",
-      "detailCutout": true
+      "detailImage": "assets/web-optimized/image-bbc684b787be5cc05da1.avif",
+      "detailCutout": true,
+      "detailFallbackImage": "assets/web-optimized/image-5963f605dfe4d6163be9.webp"
     },
     "УТ000002513": {
       "slide": 41,
@@ -4416,7 +4422,7 @@ window.LADOGA_CATALOG = {
         60.839,
         72.105
       ],
-      "figmaImage": "assets/figma/1-фото-I299-8559-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-ab51c9823fc8934ab6fb.webp",
       "sourceCard": 103,
       "originalName": "Imperial collection Ruby (red) in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4426,7 +4432,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002513.webp",
+      "detailImage": "assets/web-optimized/image-0d6ac7a06f0196224a0b.webp",
       "detailCutout": true
     },
     "УТ000002851": {
@@ -4458,7 +4464,7 @@ window.LADOGA_CATALOG = {
         60.664,
         72.895
       ],
-      "figmaImage": "assets/figma/1-фото-I299-8467-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-57476c1effe28dcf1a0f.webp",
       "sourceCard": 104,
       "originalName": "Imperial collection Pearl (white) in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4468,7 +4474,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002851.webp",
+      "detailImage": "assets/web-optimized/image-7c97a31f2628d03c4fcb.webp",
       "detailCutout": true
     },
     "УТ000002480": {
@@ -4503,7 +4509,7 @@ window.LADOGA_CATALOG = {
         61.189,
         73.684
       ],
-      "figmaImage": "assets/figma/1-фото-I299-8468-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b60bd54aa04908be28a1.webp",
       "sourceCard": 105,
       "originalName": "Imperial collection Gold in velvet gift box",
       "serving": "Подача: 5–12 °C",
@@ -4513,7 +4519,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002480.webp",
+      "detailImage": "assets/web-optimized/image-a9220ec65434f8f6f217.webp",
       "detailCutout": true
     },
     "УТ000002538": {
@@ -4545,7 +4551,7 @@ window.LADOGA_CATALOG = {
         74.476,
         82.368
       ],
-      "figmaImage": "assets/figma/1-фото-I299-8469-286-1198@2x.png",
+      "figmaImage": "assets/web-optimized/image-b31a72879eed1d56157b.webp",
       "sourceCard": 106,
       "originalName": "Imperial collection in tube",
       "serving": "Подача: 5–12 °C",
@@ -4555,7 +4561,7 @@ window.LADOGA_CATALOG = {
       ],
       "detailSection": "Императорская коллекция",
       "giftPackaging": true,
-      "detailImage": "assets/packaging-cutouts/ut000002538.webp",
+      "detailImage": "assets/web-optimized/image-76fc88ee313576bae8c3.webp",
       "detailCutout": true
     }
   }

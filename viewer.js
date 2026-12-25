@@ -3,6 +3,14 @@
 
   const { products } = window.LADOGA_CATALOG;
   const byId = id => document.getElementById(id);
+  document.querySelectorAll('img[data-fallback-image]').forEach(image => {
+    const fallback = () => {
+      image.removeEventListener('error', fallback);
+      image.src = image.dataset.fallbackImage;
+    };
+    image.addEventListener('error', fallback, { once: true });
+    if (image.complete && !image.naturalWidth) fallback();
+  });
   const presentation = byId('presentation');
   const dialog = document.querySelector('.product-dialog');
   const detailPage = dialog.querySelector('.detail-page');
@@ -248,6 +256,11 @@
     const photo = byId('product-image');
     photo.alt = product.giftPackaging && !product.packagingImage
       ? `${product.name} — подарочная упаковка` : product.name;
+    photo.onerror = product.detailFallbackImage ? () => {
+      if (currentProduct !== sku) return;
+      photo.onerror = null;
+      photo.src = product.detailFallbackImage;
+    } : null;
     photo.src = product.detailImage || product.figmaImage;
     const packagingPhoto = byId('product-packaging-image');
     packagingPhoto.hidden = !product.packagingImage;
