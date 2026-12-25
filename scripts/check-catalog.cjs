@@ -1,0 +1,26 @@
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+global.window = {};
+require('../catalog.js');
+const { products } = window.LADOGA_CATALOG;
+const html = fs.readFileSync(require('node:path').join(__dirname, '../index.html'), 'utf8');
+const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+assert.equal(new Set(ids).size, ids.length, 'Duplicate document IDs');
+assert.equal(Object.keys(products).length, 106);
+for (const [sku, p] of Object.entries(products)) {
+  assert.equal(ids.filter(id => id === 'card-' + sku).length, 1, sku + ': one tile');
+  assert.ok(ids.includes('slide-' + String(p.slide).padStart(2, '0')), sku + ': parent route');
+  assert.ok(p.originalName, sku + ': original name');
+  assert.ok(p.details['Описание']?.length, sku + ': description');
+  assert.ok(Object.values(p.details).flat().every(t => typeof t === 'string' && t.trim()), sku + ': complete paragraphs');
+  for (const key of ['figmaImage', 'image', 'detailImage']) if (p[key]) assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',p[key])), sku + ': image ' + key);
+}
+for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
+  const path = match[1];
+  if (/^(https?:|tel:|mailto:|data:)/.test(path)) continue;
+  assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',path)), 'Missing resource: ' + path);
+}
+assert.deepEqual(Object.entries(products).filter(([_,p])=>p.slide===13).map(([sku])=>sku).sort(), ['УТ000030244','УТ000005402','УТ000006407','УТ000002492'].sort());
+assert.ok(products['УТ000006015'].figmaImage.includes('mouton-rothschild'));
+assert.equal(Object.keys(products['УТ000028939'].details).filter(x=>['О бренде','Это интересно'].includes(x)).length, 2);
+console.log('PASS: 106 products, complete descriptions and original names; unique routes, local assets, Italian groups, Mouton photo and Epu sections.');

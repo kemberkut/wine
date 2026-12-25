@@ -232,16 +232,20 @@
 
   function renderProduct(sku, product) {
     currentProduct = sku;
-    byId('product-section').textContent = product.section;
+    byId('product-section').textContent = product.detailSection || product.section;
     byId('product-code').textContent = sku;
     byId('product-origin').textContent = product.region;
+    byId('product-serving').textContent = product.serving || '';
     const name = byId('product-name');
     name.textContent = product.name;
+    const originalName = byId('product-original-name');
+    originalName.textContent = product.originalName || '';
+    originalName.hidden = !product.originalName || product.originalName === product.name;
     const photo = byId('product-image');
     photo.alt = product.name;
     photo.src = product.detailImage || product.figmaImage;
 
-    byId('product-specs').replaceChildren(...product.specs.map(text => {
+    byId('product-specs').replaceChildren(...(product.detailSpecs || product.specs).map(text => {
       const item = document.createElement('li');
       item.textContent = text;
       return item;
@@ -266,8 +270,25 @@
     const specs = byId('product-specs');
     const descriptionTop = Math.max(401, specs.offsetParent.offsetTop + specs.offsetTop + specs.offsetHeight + 40);
     details.style.setProperty('--description-top', descriptionTop + 'px');
-    details.style.setProperty('--description-height', (771 - descriptionTop) + 'px');
+    updateDetailHeight();
   }
+
+  function updateDetailHeight() {
+    if (!dialog.open) return;
+    if (matchMedia('(max-width: 700px)').matches) {
+      detailPage.style.removeProperty('height');
+      return;
+    }
+    const details = byId('product-details');
+    const copy = dialog.querySelector('.detail-copy');
+    const descriptionTop = copy.offsetTop + copy.offsetHeight + 32;
+    details.style.setProperty('--description-top', descriptionTop + 'px');
+    const scale = detailPage.clientWidth / 1440;
+    detailPage.style.height = Math.ceil(Math.max(810, descriptionTop + details.scrollHeight + 48) * scale) + 'px';
+  }
+
+  window.addEventListener('resize', updateDetailHeight);
+  document.fonts.ready.then(updateDetailHeight);
 
   function syncRoute() {
     let sku = '';

@@ -703,3 +703,35 @@ a:focus-visible, #close-product:focus-visible {
   #product-details:empty { display: none; }
   #close-product { top: 5px; right: 8px; }
 }
+
+/* Updated card text follows the current Figma layout and remains fully scrollable. */
+#product-original-name { margin: 10px 0 0; color: #626365; font-size: 15px; line-height: 1.4; }
+#product-original-name[hidden] { display: none; }
+#product-origin { margin-top: 20px; }
+#product-specs { margin-top: 16px; }
+#product-details { max-height: none; overflow: visible; }
+#product-details h2 { color: var(--brand); }
+.product-dialog { overflow-y: auto; }
+.detail-page { aspect-ratio: auto; min-height: calc(810px * var(--detail-scale)); }
+.chapter .original-artwork p.figma-node { top: 515px; width: 430px; height: auto; font-size: 18px; line-height: 1.4; }
+.chapter .chapter-countries { position: absolute; left: 75px; top: 710px; width: 430px; margin: 0; font-size: 18px; line-height: 1.4; }
+.mobile-chapter-countries { margin: 0; padding: 0 var(--web-gutter) 32px; font-size: 15px; line-height: 1.5; }
+@media (max-width: 700px) {
+  .detail-page { min-height: 0; }
+  #product-original-name { font-size: 14px; }
+  #product-origin { margin-top: 16px; }
+}
+
+#product-serving { margin: 14px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+@media (max-width: 700px) {
+  .detail-photo { height: auto; }
+  .detail-photo img { height: clamp(235px, 44svh, 385px); }
+  #product-serving { font-size: 13px; }
+}
+
+@media (max-width: 700px) {
+  .mobile-chapter { min-height: 790px; aspect-ratio: auto; }
+  .mobile-chapter::before { inset: 20.6% 20% 14% 0; }
+  .mobile-chapter-copy { top: 49%; width: 46%; line-height: 1.45; }
+  .mobile-chapter-countries { position: absolute; z-index: 3; left: 7%; top: 79%; width: 48%; padding: 0; font-size: 13px; }
+}
