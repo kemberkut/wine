@@ -23,9 +23,10 @@ for (const [sku, p] of Object.entries(products)) {
   }
 }
 for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
-  const path = match[1];
-  if (/^(https?:|tel:|mailto:|data:)/.test(path)) continue;
-  assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',path)), 'Missing resource: ' + path);
+  const reference = match[1];
+  if (/^(https?:|tel:|mailto:|data:)/.test(reference)) continue;
+  const path = decodeURIComponent(reference.split(/[?#]/, 1)[0]);
+  assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',path)), 'Missing resource: ' + reference);
 }
 for (const match of html.matchAll(/data-fallback-image="([^"]+)"/g)) {
   assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',match[1])), 'Missing fallback: ' + match[1]);
