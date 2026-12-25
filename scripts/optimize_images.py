@@ -322,6 +322,8 @@ def main():
     parser.add_argument('--avif-only', action='store_true', help='Skip repeated WebP refinement and try AVIF on remaining large images.')
     parser.add_argument('--no-avif', action='store_true', help='Use only WebP and original formats.')
     args = parser.parse_args()
+    if args.lossless and args.refine_existing:
+        parser.error('--refine-existing is perceptual; use a fresh --lossless batch for pixel-exact output.')
     root = args.root.resolve()
     if args.refine_existing:
         report = json.loads(args.report.read_text())
@@ -370,6 +372,8 @@ def main():
         return
     if args.apply_existing:
         report = json.loads(args.report.read_text())
+        if args.lossless and not report.get('lossless_only'):
+            parser.error('This report contains perceptual compression; it is not a --lossless report.')
         for record in report['images']:
             assert hashlib.sha256((root / record['source']).read_bytes()).hexdigest() == record['source_sha256']
             assert hashlib.sha256((root / record['asset']).read_bytes()).hexdigest() == record['output_sha256']

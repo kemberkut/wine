@@ -7,6 +7,12 @@ images are kept or converted losslessly. For large images it selects the highest
 tested quality within the 500 KiB budget, subject to visual-similarity checks.
 The budget is soft: an image remains larger if the quality threshold requires it.
 
+Most copies use WebP. Delicate artwork that exceeds the budget can use AVIF with
+full 4:4:4 color and lossless alpha, while retaining a WebP fallback for browsers
+that cannot decode AVIF. The viewer applies these fallbacks automatically. Use
+`--no-avif` to restrict formats. An optional local `cwebp` executable improves color
+conversion on fine artwork; the script still works without it. No images are uploaded.
+
 ```sh
 python3 -m venv .venv-images
 .venv-images/bin/python -m pip install -r scripts/requirements-images.txt
