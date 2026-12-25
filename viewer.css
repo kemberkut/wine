@@ -339,6 +339,46 @@ a:focus-visible, #close-product:focus-visible {
   object-fit: cover;
 }
 
+
+.cover-brand {
+  position: absolute;
+  left: 54px;
+  top: 48px;
+  width: 196px;
+  height: auto;
+}
+.cover-copy {
+  position: absolute;
+  left: 54px;
+  top: 310px;
+  width: 610px;
+  color: #fff;
+}
+.cover-copy h1 {
+  margin: 0;
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -2px;
+}
+.cover-copy p {
+  margin: 26px 0 0;
+  color: #bf8697;
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.cover-caption {
+  position: absolute;
+  left: 58px;
+  bottom: 34px;
+  margin: 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
 .mobile-intro, .mobile-chapter { display: none; }
 @media (max-width: 700px) {
   .responsive-intro, .chapter { aspect-ratio: auto; content-visibility: visible; }
