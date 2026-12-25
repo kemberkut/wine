@@ -95,6 +95,7 @@ window.LADOGA_CATALOG = {
       "region": "Италия, Венето",
       "name": "Просекко Болла Экстра Драй",
       "specs": [
+        "Подарочная упаковка",
         "Белое, экстра драй",
         "0,75 л, 11%",
         "Без выдержки",
@@ -133,13 +134,16 @@ window.LADOGA_CATALOG = {
         "Без выдержки",
         "Глера (100%)"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000008213.webp"
     },
     "УТ000007492": {
       "slide": 5,
       "region": "Италия, Венето",
       "name": "Болла Конельяно Вальдоббьядене Супериоре",
       "specs": [
+        "Подарочная упаковка",
         "Белое, брют",
         "0,75 л, 11%",
         "Без выдержки",
@@ -170,17 +174,21 @@ window.LADOGA_CATALOG = {
       "originalName": "Prosecco Bolla Conegliano Valdobbiadene Superiore DOCG",
       "serving": "Подача: 8 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Белое, брют, 0,75 л, 11%, 2023",
         "Без выдержки",
         "Глера"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007492.webp"
     },
     "УТ000005235": {
       "slide": 5,
       "region": "Испания, Кава",
       "name": "Кава Нувиана Брют",
       "specs": [
+        "Подарочная упаковка",
         "Белое, брют",
         "0,75 л, 11,5%",
         "9 месяцев на осадке",
@@ -218,7 +226,9 @@ window.LADOGA_CATALOG = {
         "9 месяцев на осадке",
         "Макабео, Шарелло, Парельяда"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000005235.webp"
     },
     "УТ000029956": {
       "slide": 6,
@@ -261,7 +271,9 @@ window.LADOGA_CATALOG = {
         "Не менее 30 месяцев на осадке",
         "Шардоне, Шенен Блан"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000029956.webp"
     },
     "УТ000030105": {
       "slide": 6,
@@ -307,7 +319,9 @@ window.LADOGA_CATALOG = {
         "16 месяцев на осадке",
         "Пино Блан, Оссерруа"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000030105.webp"
     },
     "УТ000030017": {
       "slide": 6,
@@ -350,13 +364,16 @@ window.LADOGA_CATALOG = {
         "Не менее 36 месяцев на осадке",
         "Пино Нуар, Шардоне, Пино Менье"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000030017.webp"
     },
     "УТ000030094": {
       "slide": 6,
       "region": "Франция, Шампань",
       "name": "Шампань Бернар Реми Брют Розе",
       "specs": [
+        "Подарочная упаковка",
         "Розовое, брют",
         "0,75 л, 12%",
         "Не менее 24 месяцев на осадке",
@@ -390,17 +407,21 @@ window.LADOGA_CATALOG = {
       "originalName": "Champagne Bernard Remy Rose brut in gift box",
       "serving": "Подача: 8–10 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Розовое, брют, 0,75 л, 12%, 2020",
         "Не менее 24 месяцев на осадке",
         "Пино Нуар, Шардоне, Пино Менье"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000030094.webp"
     },
     "УТ000007450": {
       "slide": 7,
       "region": "Франция, Шампань",
       "name": "Шампань Арло Гран Кюве Премье Крю",
       "specs": [
+        "Подарочная упаковка",
         "Белое, брют",
         "0,75 л, 12,5%",
         "Выдержка не менее 36 месяцев на осадке",
@@ -439,13 +460,16 @@ window.LADOGA_CATALOG = {
         "Выдержка не менее 36 месяцев на осадке",
         "Пино Менье, Пино Нуар, Шардоне"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007450.webp"
     },
     "ЛД-00000357": {
       "slide": 7,
       "region": "Россия, Крым",
       "name": "ЭССЕ Миллезим",
       "specs": [
+        "Подарочная упаковка",
         "Белое, экстра брют",
         "0,75 л, 11,5%",
         "120 месяцев на осадке",
@@ -483,13 +507,16 @@ window.LADOGA_CATALOG = {
         "120 месяцев на осадке",
         "Шардоне"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000357.webp"
     },
     "ЛД-00000761": {
       "slide": 7,
       "region": "Россия, Крым",
       "name": "ЭССЕ Брют",
       "specs": [
+        "Подарочная упаковка",
         "Белое, экстра брют",
         "0,75 л, 11,5%",
         "60 месяцев на осадке",
@@ -519,11 +546,14 @@ window.LADOGA_CATALOG = {
       "originalName": "Esse Grand Cuvee",
       "serving": "Подача: 8–10 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Белое, экстра брют, 0,75 л, 11,5%, 2019",
         "60 месяцев на осадке",
         "Шардоне"
       ],
-      "detailSection": "Игристые вина и шампанское"
+      "detailSection": "Игристые вина и шампанское",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000761.webp"
     },
     "УТ000030237": {
       "slide": 9,
@@ -2042,6 +2072,7 @@ window.LADOGA_CATALOG = {
       "region": "Португалия, Долина Дору",
       "name": "Копке Колейта Порто",
       "specs": [
+        "Подарочная упаковка",
         "Портвейн",
         "0,75 л, 20%",
         "35 лет"
@@ -2070,16 +2101,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Kopke Colheita Porto 1985 in wooden gift box",
       "serving": "Подача: 14–16 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Портвейн, 0,75 л, 20%, 1985",
         "35 лет"
       ],
-      "detailSection": "Креплёные вина / Портвейн"
+      "detailSection": "Креплёные вина / Портвейн",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000003736.webp"
     },
     "УТ000002028": {
       "slide": 22,
       "region": "Португалия, Долина Дору",
       "name": "Копке Порто",
       "specs": [
+        "Подарочная упаковка",
         "Портвейн",
         "0,75 л, 20%",
         "10 лет"
@@ -2115,13 +2150,16 @@ window.LADOGA_CATALOG = {
         "Портвейн, 0,75 л, 20%",
         "10 лет"
       ],
-      "detailSection": "Креплёные вина / Портвейн"
+      "detailSection": "Креплёные вина / Портвейн",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002028.webp"
     },
     "ЛД-00000710": {
       "slide": 22,
       "region": "Португалия, Долина Дору",
       "name": "Гран Круз Порто",
       "specs": [
+        "Подарочная упаковка",
         "Портвейн",
         "0,75 л, 20%",
         "20 лет"
@@ -2153,10 +2191,13 @@ window.LADOGA_CATALOG = {
       "originalName": "Gran Cruz Porto 20 Years",
       "serving": "Подача: 14–16 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Портвейн, 0,75 л, 20%",
         "20 лет"
       ],
-      "detailSection": "Креплёные вина / Портвейн"
+      "detailSection": "Креплёные вина / Портвейн",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000710.webp"
     },
     "УТ000006015": {
       "slide": 24,
@@ -2436,6 +2477,7 @@ window.LADOGA_CATALOG = {
       "region": "Соединённое Королевство, Шотландия",
       "name": "Катти Сарк Ориджинал",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 40%",
         "4 года"
@@ -2471,13 +2513,16 @@ window.LADOGA_CATALOG = {
         "Виски, 0,7 л, 40%",
         "4 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000004925.webp"
     },
     "00-00000064": {
       "slide": 27,
       "region": "Соединённое Королевство, Спейсайд",
       "name": "Глен Морей Сингл Молт",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 40%",
         "12 лет"
@@ -2506,16 +2551,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Glen Moray Single Malt Elgin Heritage 12 YO in gift box",
       "serving": "Подача: 18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 40%",
         "12 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/00-00000064.webp"
     },
     "ЛД-00001123": {
       "slide": 27,
       "region": "Соединённое Королевство, Спейсайд",
       "name": "Глен Морей Сингл Молт Элгин Эритаж 15-летний п/у",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 40%",
         "15 лет"
@@ -2544,16 +2593,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Glen Moray Single Malt 15 YO in gift box",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 40%",
         "15 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00001123.webp"
     },
     "ЛД-00001124": {
       "slide": 27,
       "region": "Соединённое Королевство, Спейсайд",
       "name": "Глен Морей Сингл Молт 18-летний",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 47,2%",
         "18 лет"
@@ -2582,16 +2635,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Glen Moray Single Malt 18 YO in gift box",
       "serving": "Подача: 18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 47,2%",
         "18 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00001124.webp"
     },
     "УТ000028778": {
       "slide": 27,
       "region": "Соединённое Королевство, Спейсайд",
       "name": "Глен Морей Оур Классик",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 40%",
         "3–9 лет в бочках из-под бурбона"
@@ -2620,16 +2677,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Glen Moray Our Classic",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 40%",
         "3–9 лет в бочках из-под бурбона"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000028778.webp"
     },
     "УТ000028776": {
       "slide": 28,
       "region": "Соединённое Королевство, Спейсайд",
       "name": "Глен Морей Шерри Каск Финиш",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 40%",
         "3–9 лет; финиш в хересных бочках 8–10 месяцев"
@@ -2659,16 +2720,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Glen Moray Double Cask Sherry Cask Finish",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 40%",
         "3–9 лет; финиш в хересных бочках 8–10 месяцев"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000028776.webp"
     },
     "УТ000005757": {
       "slide": 28,
       "region": "Япония, Хёго",
       "name": "Акаши Сингл Молт",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,5 л, 46%"
       ],
@@ -2696,15 +2761,19 @@ window.LADOGA_CATALOG = {
       "originalName": "Akashi Single Malt in gift box",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,5 л, 46%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000005757.webp"
     },
     "УТ000006319": {
       "slide": 28,
       "region": "Ирландия, Мит",
       "name": "Уистлер Кальвадос Каск Финиш",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 43%",
         "Не менее 4 лет; финиш в кальвадосе от 15 месяцев"
@@ -2734,16 +2803,20 @@ window.LADOGA_CATALOG = {
       "originalName": "The Whistler Calvados Cask Finish Irish Whiskey",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 43%",
         "Не менее 4 лет; финиш в кальвадосе от 15 месяцев"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000006319.webp"
     },
     "УТ000006321": {
       "slide": 28,
       "region": "Ирландия, Мит",
       "name": "Уистлер Мозаик Марсала Каск",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 46%",
         "Бочки из-под бурбона; финиш в марсале"
@@ -2773,16 +2846,20 @@ window.LADOGA_CATALOG = {
       "originalName": "The Whistler Mosaique Marsala Cask Irish Whiskey",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 46%",
         "Бочки из-под бурбона; финиш в марсале"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000006321.webp"
     },
     "УТ000006320": {
       "slide": 29,
       "region": "Ирландия, Мит",
       "name": "Уистлер Олоросо Шерри Каск Финиш",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 43%",
         "Не менее 4 лет; финиш в олоросо от 1 года"
@@ -2819,13 +2896,16 @@ window.LADOGA_CATALOG = {
         "Виски, 0,7 л, 43%",
         "Не менее 4 лет; финиш в олоросо от 1 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000006320.webp"
     },
     "УТ000007339": {
       "slide": 29,
       "region": "Ирландия, Мит",
       "name": "Уистлер Пи Экс Ай Лав Ю",
       "specs": [
+        "Подарочная упаковка",
         "Виски",
         "0,7 л, 46%",
         "Бочки из-под бурбона; финиш в PX от 9 месяцев"
@@ -2854,16 +2934,20 @@ window.LADOGA_CATALOG = {
       "originalName": "The Whistler P.X. I Love You Single Malt Irish Whiskey in gift box",
       "serving": "Подача: 16–18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Виски, 0,7 л, 46%",
         "Бочки из-под бурбона; финиш в PX от 9 месяцев"
       ],
-      "detailSection": "Крепкие спиртные напитки / Виски"
+      "detailSection": "Крепкие спиртные напитки / Виски",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007339.webp"
     },
     "ЛД-00000414": {
       "slide": 30,
       "region": "Франция, Коньяк",
       "name": "Рулле VSOP",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,5 л, 40%",
         "4 года"
@@ -2892,16 +2976,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet V.S.O.P. in gift box",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,5 л, 40%, 2017",
         "4 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000414.webp"
     },
     "ЛД-00000790": {
       "slide": 30,
       "region": "Франция, Коньяк",
       "name": "Рулле VS",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "3 года"
@@ -2930,16 +3018,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet VS Cognac",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%",
         "3 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000790.webp"
     },
     "УТ000007702": {
       "slide": 30,
       "region": "Франция, Коньяк",
       "name": "Рулле Каде XO",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "10 лет"
@@ -2968,16 +3060,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet X.O. Cadet in gift box",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%, 2008",
         "10 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007702.webp"
     },
     "УТ000008558": {
       "slide": 30,
       "region": "Франция, Коньяк",
       "name": "Рулле 250 Анниверсер",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 43%",
         "50 лет"
@@ -3006,16 +3102,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet 250 Anniversaire",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 43%",
         "50 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000008558.webp"
     },
     "УТ000001567": {
       "slide": 31,
       "region": "Франция, Коньяк, Гранд-Шампань",
       "name": "Рулле XO Голд Гранд Шампань",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "Выдержка от 10 лет в лимузенском дубе"
@@ -3045,16 +3145,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet X.O. Gold Champagne in cardboard box with magnetic clasp",
       "serving": "",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%, 1995",
         "Выдержка от 10 лет в лимузенском дубе"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000001567.webp"
     },
     "УТ000001565": {
       "slide": 31,
       "region": "Франция, Коньяк",
       "name": "Рулле XO Роял Фэн Буа",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "10 лет"
@@ -3084,16 +3188,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet X.O. Royal Fins Bois in cardboard box with magnetic clasp",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%, 1995",
         "10 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000001565.webp"
     },
     "УТ000030344": {
       "slide": 31,
       "region": "Франция, Коньяк",
       "name": "Рулле XXO Шахматный релиз",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "30 лет"
@@ -3126,16 +3234,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet XXO Cuvée Jubilé",
       "serving": "",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%",
         "30 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000030344.webp"
     },
     "УТ000001569": {
       "slide": 31,
       "region": "Франция, Коньяк",
       "name": "Рулле Эритаж Гранд Шампань",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "23 года"
@@ -3168,16 +3280,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet Heritage Grande Champagne",
       "serving": "Подача: 20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%, 1985",
         "23 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000001569.webp"
     },
     "УТ000001566": {
       "slide": 32,
       "region": "Франция, Коньяк",
       "name": "Рулле Эритаж Фэн Буа",
       "specs": [
+        "Подарочная упаковка",
         "Коньяк",
         "0,7 л, 40%",
         "23 года"
@@ -3209,16 +3325,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Roullet Heritage Fins Bois",
       "serving": "Подача: 18 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Коньяк, 0,7 л, 40%, 1985",
         "23 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Коньяк"
+      "detailSection": "Крепкие спиртные напитки / Коньяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000001566.webp"
     },
     "УТ000007204": {
       "slide": 33,
       "region": "Франция, Арманьяк",
       "name": "Жанно XO",
       "specs": [
+        "Подарочная упаковка",
         "Арманьяк",
         "0,7 л, 40%",
         "30 лет"
@@ -3247,16 +3367,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Janneau X.O. in gift box",
       "serving": "Подача: 20–22 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Арманьяк, 0,7 л, 40%, 2009",
         "30 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Арманьяк"
+      "detailSection": "Крепкие спиртные напитки / Арманьяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007204.webp"
     },
     "УТ000007198": {
       "slide": 33,
       "region": "Франция, Арманьяк",
       "name": "Жанно Наполеон",
       "specs": [
+        "Подарочная упаковка",
         "Арманьяк",
         "0,7 л, 40%",
         "10 лет"
@@ -3292,13 +3416,16 @@ window.LADOGA_CATALOG = {
         "Арманьяк, 0,7 л, 40%, 2011",
         "10 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Арманьяк"
+      "detailSection": "Крепкие спиртные напитки / Арманьяк",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007198.webp"
     },
     "УТ000007063": {
       "slide": 34,
       "region": "Франция, Кальвадос",
       "name": "Пэр Маглуар VSOP Сингл Молт Каск Финиш",
       "specs": [
+        "Подарочная упаковка",
         "Кальвадос",
         "0,7 л, 40%",
         "5 лет"
@@ -3328,16 +3455,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Pere Magloire V.S.O.P. Single Malt Cask Finish in gift box",
       "serving": "Подача: 20–22 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Кальвадос, 0,7 л, 40%",
         "5 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Кальвадос"
+      "detailSection": "Крепкие спиртные напитки / Кальвадос",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007063.webp"
     },
     "УТ000002373": {
       "slide": 34,
       "region": "Франция, Кальвадос",
       "name": "Пэр Маглуар Мемуар XO",
       "specs": [
+        "Подарочная упаковка",
         "Кальвадос",
         "0,7 л, 40%",
         "15 лет"
@@ -3366,16 +3497,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Pere Magloire Memoire X.O. in gift box",
       "serving": "Подача: 20–22 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Кальвадос, 0,7 л, 40%",
         "15 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Кальвадос"
+      "detailSection": "Крепкие спиртные напитки / Кальвадос",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002373.webp"
     },
     "УТ000028107": {
       "slide": 34,
       "region": "Франция, Кальвадос",
       "name": "Пэр Маглуар Фин VS",
       "specs": [
+        "Подарочная упаковка",
         "Кальвадос",
         "0,7 л, 40%",
         "2 года"
@@ -3404,10 +3539,13 @@ window.LADOGA_CATALOG = {
       "originalName": "Pere Magloire FINE V.S. in gift box",
       "serving": "Подача: 20–22 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Кальвадос, 0,7 л, 40%",
         "2 года"
       ],
-      "detailSection": "Крепкие спиртные напитки / Кальвадос"
+      "detailSection": "Крепкие спиртные напитки / Кальвадос",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000028107.webp"
     },
     "УТ000030703": {
       "slide": 35,
@@ -3486,6 +3624,7 @@ window.LADOGA_CATALOG = {
       "region": "Россия, Санкт-Петербург",
       "name": "Барристер Органик",
       "specs": [
+        "Подарочная упаковка",
         "Джин",
         "0,7 л, 40%"
       ],
@@ -3519,13 +3658,16 @@ window.LADOGA_CATALOG = {
         "Подарочная упаковка",
         "Джин, 0,7 л, 40%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Джин"
+      "detailSection": "Крепкие спиртные напитки / Джин",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000007040.webp"
     },
     "УТ000005205": {
       "slide": 36,
       "region": "Россия, Санкт-Петербург",
       "name": "Imperial Collection Gold Black Edition",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "1 л, 40%"
       ],
@@ -3554,15 +3696,19 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial Collection Gold Black Edition",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 1 л, 40%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Водка"
+      "detailSection": "Крепкие спиртные напитки / Водка",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000005205.webp"
     },
     "УТ000029552": {
       "slide": 36,
       "region": "Россия, Санкт-Петербург",
       "name": "Романов с лафитником",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%",
         "Спирт «Люкс»"
@@ -3591,16 +3737,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Romanov Vodka",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%",
         "Спирт «Люкс»"
       ],
-      "detailSection": "Крепкие спиртные напитки / Водка"
+      "detailSection": "Крепкие спиртные напитки / Водка",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000029552.webp"
     },
     "УТ000002376": {
       "slide": 36,
       "region": "Россия, Санкт-Петербург",
       "name": "Царская Золотая со стопками",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -3629,15 +3779,19 @@ window.LADOGA_CATALOG = {
       "originalName": "Czar's Gold",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Водка"
+      "detailSection": "Крепкие спиртные напитки / Водка",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002376.webp"
     },
     "УТ000002185": {
       "slide": 36,
       "region": "Россия, Санкт-Петербург",
       "name": "Царское Село",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -3668,15 +3822,19 @@ window.LADOGA_CATALOG = {
       "originalName": "Tsarskoe Selo",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Водка"
+      "detailSection": "Крепкие спиртные напитки / Водка",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002185.webp"
     },
     "УТ000005261": {
       "slide": 37,
       "region": "Россия, Санкт-Петербург",
       "name": "Царь Иван Грозный",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -3710,7 +3868,9 @@ window.LADOGA_CATALOG = {
         "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Крепкие спиртные напитки / Водка"
+      "detailSection": "Крепкие спиртные напитки / Водка",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000005261.webp"
     },
     "ЛД-00000884": {
       "slide": 37,
@@ -3792,6 +3952,7 @@ window.LADOGA_CATALOG = {
       "region": "Польша · купаж: Карибский бассейн",
       "name": "327 XO",
       "specs": [
+        "Подарочная упаковка",
         "Ром",
         "0,7 л, 40%",
         "не менее 7 лет"
@@ -3821,16 +3982,20 @@ window.LADOGA_CATALOG = {
       "originalName": "327 Double Aged Rum XO",
       "serving": "Подача: 18–20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Ром, 0,7 л, 40%",
         "не менее 7 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Ром"
+      "detailSection": "Крепкие спиртные напитки / Ром",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ld-00000405.webp"
     },
     "УТ000006150": {
       "slide": 38,
       "region": "Маврикий, Памплемус",
       "name": "Лэйзи Додо Сингл Истейт",
       "specs": [
+        "Подарочная упаковка",
         "Ром",
         "0,7 л, 40%",
         "3–9 лет в американском и французском дубе"
@@ -3867,13 +4032,16 @@ window.LADOGA_CATALOG = {
         "Ром, 0,7 л, 40%",
         "3–9 лет в американском и французском дубе"
       ],
-      "detailSection": "Крепкие спиртные напитки / Ром"
+      "detailSection": "Крепкие спиртные напитки / Ром",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000006150.webp"
     },
     "УТ000029584": {
       "slide": 38,
       "region": "Гватемала, Реталулеу, Кесальтенанго",
       "name": "Ботран №8 Резерва Классика",
       "specs": [
+        "Подарочная упаковка",
         "Ром",
         "0,7 л, 40%",
         "8 лет"
@@ -3903,16 +4071,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Botran Reserva Clásica Nº8 Ron Gift Box",
       "serving": "Подача: 18–20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Ром, 0,7 л, 40%",
         "8 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Ром"
+      "detailSection": "Крепкие спиртные напитки / Ром",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000029584.webp"
     },
     "УТ000029840": {
       "slide": 38,
       "region": "Колумбия, Кальдас, Манисалес",
       "name": "Вьехо де Кальдас Гран Резерва Эспесьяль",
       "specs": [
+        "Подарочная упаковка",
         "Ром",
         "0,7 л, 40%",
         "15 лет"
@@ -3945,16 +4117,21 @@ window.LADOGA_CATALOG = {
       "originalName": "Viejo de Caldas Gran Reserva Especial 15 in gift box",
       "serving": "Подача: 18–20 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Ром, 0,7 л, 40%",
         "15 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Ром"
+      "detailSection": "Крепкие спиртные напитки / Ром",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000029840.webp",
+      "packagingImage": "assets/packaging/ut000029840-box.webp"
     },
     "УТ000006529": {
       "slide": 39,
       "region": "Италия, Пьемонт",
       "name": "Сибона Сотерн Вуд Финиш",
       "specs": [
+        "Подарочная упаковка",
         "Граппа",
         "0,5 л, 44%",
         "1 год в стали, 2 года в дубе, 2 года в бочках сотерна"
@@ -3984,16 +4161,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Sibona Riserva Sauternes Wood Finish in tube",
       "serving": "Подача: 17–19 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Граппа, 0,5 л, 44%, 2019",
         "1 год в стали, 2 года в дубе, 2 года в бочках сотерна"
       ],
-      "detailSection": "Крепкие спиртные напитки / Граппа"
+      "detailSection": "Крепкие спиртные напитки / Граппа",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000006529.webp"
     },
     "УТ000002143": {
       "slide": 39,
       "region": "Италия, Пьемонт",
       "name": "Сибона XO",
       "specs": [
+        "Подарочная упаковка",
         "Граппа",
         "0,5 л, 44%",
         "7 лет"
@@ -4022,16 +4203,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Sibona X.O.",
       "serving": "Подача: 17–19 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Граппа, 0,5 л, 44%, 2015",
         "7 лет"
       ],
-      "detailSection": "Крепкие спиртные напитки / Граппа"
+      "detailSection": "Крепкие спиртные напитки / Граппа",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002143.webp"
     },
     "УТ000005222": {
       "slide": 41,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Драконы и птицы",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4062,15 +4247,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Red with flowers and dragons in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000005222.webp",
+      "packagingImage": "assets/packaging/ut000005222-box.webp"
     },
     "УТ000002550": {
       "slide": 41,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Зелёное яйцо",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4099,15 +4289,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Emerald (green) in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002550.webp",
+      "packagingImage": "assets/packaging/ut000002550-box.webp"
     },
     "УТ000002551": {
       "slide": 41,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Синее яйцо",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4136,15 +4331,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Sapphire (blue) in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002551.webp",
+      "packagingImage": "assets/packaging/ut000002551-box.webp"
     },
     "УТ000002513": {
       "slide": 41,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Красное яйцо",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4172,15 +4372,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Ruby (red) in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002513.webp",
+      "packagingImage": "assets/packaging/ut000002513-box.webp"
     },
     "УТ000002851": {
       "slide": 42,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Белое яйцо",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4209,15 +4414,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Pearl (white) in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002851.webp",
+      "packagingImage": "assets/packaging/ut000002851-box.webp"
     },
     "УТ000002480": {
       "slide": 42,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Золотое яйцо",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4249,15 +4459,20 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection Gold in velvet gift box",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002480.webp",
+      "packagingImage": "assets/packaging/ut000002480-box.webp"
     },
     "УТ000002538": {
       "slide": 42,
       "region": "Россия, Санкт-Петербург",
       "name": "Императорская коллекция Графин в тубе",
       "specs": [
+        "Подарочная упаковка",
         "Водка",
         "0,7 л, 40%"
       ],
@@ -4286,9 +4501,12 @@ window.LADOGA_CATALOG = {
       "originalName": "Imperial collection in tube",
       "serving": "Подача: 5–12 °C",
       "detailSpecs": [
+        "Подарочная упаковка",
         "Водка, 0,7 л, 40%"
       ],
-      "detailSection": "Императорская коллекция"
+      "detailSection": "Императорская коллекция",
+      "giftPackaging": true,
+      "detailImage": "assets/packaging/ut000002538.webp"
     }
   }
 };

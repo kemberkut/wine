@@ -246,8 +246,20 @@
     originalName.textContent = product.originalName || '';
     originalName.hidden = !product.originalName || product.originalName === product.name;
     const photo = byId('product-image');
-    photo.alt = product.name;
+    photo.alt = product.giftPackaging && !product.packagingImage
+      ? `${product.name} — подарочная упаковка` : product.name;
     photo.src = product.detailImage || product.figmaImage;
+    const packagingPhoto = byId('product-packaging-image');
+    packagingPhoto.hidden = !product.packagingImage;
+    photo.closest('.detail-photo').classList.toggle('has-gift-packaging', !!product.giftPackaging);
+    photo.parentElement.classList.toggle('has-packaging-photo', !!product.packagingImage);
+    if (product.packagingImage) {
+      packagingPhoto.alt = `Подарочная упаковка — ${product.name}`;
+      packagingPhoto.src = product.packagingImage;
+    } else {
+      packagingPhoto.removeAttribute('src');
+      packagingPhoto.alt = '';
+    }
 
     byId('product-specs').replaceChildren(...(product.detailSpecs || product.specs).map(text => {
       const item = document.createElement('li');

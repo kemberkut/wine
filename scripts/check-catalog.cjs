@@ -13,7 +13,14 @@ for (const [sku, p] of Object.entries(products)) {
   assert.ok(p.originalName, sku + ': original name');
   assert.ok(p.details['Описание']?.length, sku + ': description');
   assert.ok(Object.values(p.details).flat().every(t => typeof t === 'string' && t.trim()), sku + ': complete paragraphs');
-  for (const key of ['figmaImage', 'image', 'detailImage']) if (p[key]) assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',p[key])), sku + ': image ' + key);
+  for (const key of ['figmaImage', 'image', 'detailImage', 'packagingImage']) if (p[key]) assert.ok(fs.existsSync(require('node:path').join(__dirname,'..',p[key])), sku + ': image ' + key);
+  if (p.giftPackaging) {
+    assert.ok(p.detailImage, sku + ': packaged product photo');
+    for (const specs of [p.specs, p.detailSpecs]) {
+      assert.equal(specs[0], 'Подарочная упаковка', sku + ': packaging first');
+      assert.equal(specs.filter(s => s === 'Подарочная упаковка').length, 1, sku + ': one packaging label');
+    }
+  }
 }
 for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
   const path = match[1];
